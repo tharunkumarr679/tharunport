@@ -98,22 +98,22 @@ const Certificates = () => {
   return (
     <PageLayout>
       {/* Page header */}
-      <section className="pt-32 pb-16 border-b border-border/30">
+      <section className="pt-24 sm:pt-32 pb-10 sm:pb-16 border-b border-border/30">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-            <span className="section-label">Recognition</span>
-            <h1 className="section-title">
+            <span className="section-label text-[9px] sm:text-xs">Recognition</span>
+            <h1 className="font-serif text-xl sm:text-3xl lg:text-4xl font-light text-foreground leading-tight">
               Certificates & <em className="italic font-light">Awards</em>
             </h1>
-            <p className="text-sm text-muted-foreground mt-3">Click on any certificate to view full size</p>
+            <p className="text-[10px] sm:text-sm text-muted-foreground mt-2 sm:mt-3">Click on any certificate to view full size</p>
           </motion.div>
         </div>
       </section>
 
       {/* Certificate Gallery */}
-      <section className="py-12">
+      <section className="py-8 sm:py-12">
         <div className="section-container">
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">
             {certificates.map((cert, i) => (
               <AnimatedSection key={i} delay={i * 0.05}>
                 <div
@@ -128,11 +128,11 @@ const Certificates = () => {
                       loading="lazy"
                     />
                   </div>
-                  <div className="p-3">
-                    <span className="text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
+                  <div className="p-2 sm:p-3">
+                    <span className="text-[7px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
                       {cert.category}
                     </span>
-                    <h3 className="font-serif text-xs sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
+                    <h3 className="font-serif text-[10px] sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
                       {cert.title}
                     </h3>
                   </div>
@@ -144,17 +144,17 @@ const Certificates = () => {
       </section>
 
       {/* Certification Timeline */}
-      <section className="py-16 border-t border-border/20">
+      <section className="py-10 sm:py-16 border-t border-border/20">
         <div className="section-container">
-          <AnimatedSection className="mb-10">
-            <span className="text-[10px] font-sans tracking-[0.3em] uppercase text-accent mb-2 block">Journey</span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-light text-foreground">
+          <AnimatedSection className="mb-6 sm:mb-10">
+            <span className="text-[8px] sm:text-[10px] font-sans tracking-[0.3em] uppercase text-accent mb-2 block">Journey</span>
+            <h2 className="font-serif text-lg sm:text-2xl lg:text-3xl font-light text-foreground">
               Certification <em className="italic">timeline</em>
             </h2>
           </AnimatedSection>
 
           <div className="relative max-w-3xl">
-            <div className="absolute left-[18px] top-0 bottom-0 w-px bg-border/30" />
+            <div className="absolute left-[14px] sm:left-[18px] top-0 bottom-0 w-px bg-border/30" />
 
             {certTimeline.map((group, i) => (
               <motion.div
@@ -163,17 +163,16 @@ const Certificates = () => {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="relative pl-12 pb-8 last:pb-0"
+                className="relative pl-9 sm:pl-12 pb-6 sm:pb-8 last:pb-0"
               >
-                {/* Dot */}
-                <div className="absolute left-2.5 top-1 w-[14px] h-[14px] rounded-full border-2 border-accent/40 bg-background z-10" />
+                <div className="absolute left-1.5 sm:left-2.5 top-1 w-3 h-3 sm:w-[14px] sm:h-[14px] rounded-full border-2 border-accent/40 bg-background z-10" />
 
-                <div className="flex flex-col gap-2">
-                  <div className="flex items-center gap-3">
-                    <span className="font-serif text-lg font-light text-accent">{group.year}</span>
-                    <group.icon className="w-4 h-4 text-accent/50" />
+                <div className="flex flex-col gap-1.5 sm:gap-2">
+                  <div className="flex items-center gap-2 sm:gap-3">
+                    <span className="font-serif text-sm sm:text-lg font-light text-accent">{group.year}</span>
+                    <group.icon className="w-3 h-3 sm:w-4 sm:h-4 text-accent/50" />
                   </div>
-                  <div className="bg-card/50 rounded-xl p-4 border border-border/15 space-y-1.5">
+                  <div className="bg-card/50 rounded-xl p-3 sm:p-4 border border-border/15 space-y-1 sm:space-y-1.5">
                     {group.items.map((item, j) => (
                       <motion.div
                         key={j}
@@ -184,7 +183,7 @@ const Certificates = () => {
                         className="flex items-start gap-2 group/item"
                       >
                         <span className="w-1 h-1 rounded-full bg-accent/40 mt-1.5 flex-shrink-0" />
-                        <span className="text-xs text-muted-foreground group-hover/item:text-foreground transition-colors duration-300">
+                        <span className="text-[10px] sm:text-xs text-muted-foreground group-hover/item:text-foreground transition-colors duration-300">
                           {item}
                         </span>
                       </motion.div>
@@ -198,9 +197,9 @@ const Certificates = () => {
       </section>
 
       {/* Summary */}
-      <section className="py-16 border-t border-border/30">
+      <section className="py-10 sm:py-16 border-t border-border/30">
         <div className="section-container">
-          <div className="grid grid-cols-4 gap-px bg-border/30 max-w-2xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-border/30 max-w-2xl mx-auto">
             {[
               { num: "84+", label: "Certificates" },
               { num: "06+", label: "World Records" },
@@ -208,9 +207,9 @@ const Certificates = () => {
               { num: "10+", label: "Internships" },
             ].map((stat, i) => (
               <AnimatedSection key={i} delay={i * 0.1}>
-                <div className="bg-background p-6 text-center elegant-card">
-                  <p className="font-serif text-xl sm:text-2xl font-light text-foreground mb-1">{stat.num}</p>
-                  <p className="text-[9px] sm:text-[10px] font-sans tracking-[0.2em] uppercase text-muted-foreground">
+                <div className="bg-background p-4 sm:p-6 text-center elegant-card">
+                  <p className="font-serif text-lg sm:text-2xl font-light text-foreground mb-1">{stat.num}</p>
+                  <p className="text-[7px] sm:text-[10px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-muted-foreground">
                     {stat.label}
                   </p>
                 </div>
