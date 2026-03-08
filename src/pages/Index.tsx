@@ -140,7 +140,7 @@ const Index = () => {
             ].map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.12}>
                 <div className="elegant-card p-4 sm:p-10 h-full bg-background">
-                  <span className="font-serif text-xl sm:text-4xl font-light text-foreground/15 block mb-2 sm:mb-4">
+                  <span className="font-serif text-xl sm:text-4xl font-light text-foreground block mb-2 sm:mb-4">
                     {item.num}
                   </span>
                   <h3 className="font-serif text-xs sm:text-lg font-light text-foreground mb-1 sm:mb-2">{item.title}</h3>
