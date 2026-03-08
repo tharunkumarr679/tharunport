@@ -1,5 +1,5 @@
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star, Shield, Globe } from "lucide-react";
+import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star, Shield, Globe, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useRef, useState } from "react";
 import PageLayout from "@/components/PageLayout";
@@ -133,6 +133,21 @@ const About = () => {
                   Cyber Security. Currently pursuing B.E. in AI & ML at K.S. Rangasamy College of Technology.
                 </p>
               </div>
+
+              {/* Download CV */}
+              <motion.a
+                href="/Tharun_Resume.pdf"
+                download
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.35, duration: 0.5 }}
+                whileHover={{ y: -2, scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+                className="inline-flex items-center gap-2 mt-4 sm:mt-6 px-5 sm:px-6 py-2 sm:py-2.5 bg-accent text-accent-foreground text-[9px] sm:text-xs font-sans tracking-[0.15em] uppercase rounded-full hover:shadow-lg transition-all duration-300"
+              >
+                <Download size={14} />
+                Download CV
+              </motion.a>
 
               {/* Skills pills */}
               <div className="flex flex-wrap gap-1 sm:gap-1.5 mt-4 sm:mt-6">
