@@ -2,7 +2,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
-import { X } from "lucide-react";
+import { X, Award, Rocket, Satellite, Brain, Shield } from "lucide-react";
 
 import c1 from "@/assets/c1.jpg";
 import c2 from "@/assets/c2.jpg";
@@ -17,67 +17,79 @@ import i1 from "@/assets/i1.jpg";
 import o1 from "@/assets/o1.jpg";
 import t1 from "@/assets/t1.jpg";
 
+const certTimeline = [
+  {
+    year: "2021",
+    icon: Award,
+    items: [
+      "Young Scientist Award — TNSF",
+      "Young Scientist Award — Rotary Club",
+      "National Level Science Exhibition — 4th Place",
+      "State Level Science Exhibition — 3rd Prize",
+      "District Level Science Exhibition — 1st Prize",
+    ],
+  },
+  {
+    year: "2022",
+    icon: Satellite,
+    items: [
+      "Guinness World Record — Femto Satellite",
+      "World Book of Records — London",
+      "Asian Book of Records",
+      "India Book of Records",
+      "Assist World Records",
+      "World Records Union",
+      "Rocket Science — Level 1 to 4 Complete",
+      "Satellite Course Complete",
+    ],
+  },
+  {
+    year: "2023",
+    icon: Rocket,
+    items: [
+      "India's First Hybrid Rocket Certificate",
+      "Honourable Students Award — Sarvam Foundation",
+      "Russian Space Research Centre Training",
+      "ISRO Scientist Project Present Program",
+    ],
+  },
+  {
+    year: "2024",
+    icon: Brain,
+    items: [
+      "NASA Space Apps Challenge — Finalist",
+      "Best Research Student Award — AEVA KSRCT",
+      "AI-ML Virtual Internship — Google for Developers (10 Weeks)",
+      "Naanmuthalvan Niralthiruvizha — ₹10,000 Winner",
+      "Power Pulse AI — Recognized by AICTE & Naan Mudhalvan",
+    ],
+  },
+  {
+    year: "2025",
+    icon: Shield,
+    items: [
+      "Oracle Certified DevOps Professional — Oracle University",
+      "Docker Foundations Professional — LinkedIn Learning",
+      "Generative AI by Microsoft — LinkedIn Learning",
+      "18-Hour Cyber Security — University of Potomac, Washington",
+      "AIML & Full-Stack Developer Intern — CubeAI Solutions, Bengaluru",
+    ],
+  },
+];
+
 const certificates = [
-  {
-    title: "World Book of Records — London",
-    category: "World Record",
-    image: c1,
-  },
-  {
-    title: "Assist World Records",
-    category: "World Record",
-    image: c2,
-  },
-  {
-    title: "Guinness World Records",
-    category: "World Record",
-    image: c3,
-  },
-  {
-    title: "India Book of Records",
-    category: "National Record",
-    image: c4,
-  },
-  {
-    title: "Asia Book of Records",
-    category: "Continental Record",
-    image: c5,
-  },
-  {
-    title: "Rotary Club — Young Scientist 2021",
-    category: "Award",
-    image: c6,
-  },
-  {
-    title: "World Records Union",
-    category: "World Record",
-    image: u1,
-  },
-  {
-    title: "AI-ML Virtual Internship — Google for Developers",
-    category: "Internship",
-    image: i1,
-  },
-  {
-    title: "Oracle Certified DevOps Professional",
-    category: "Certification",
-    image: o1,
-  },
-  {
-    title: "NCERT Exam — KS Rangasamy College",
-    category: "Achievement",
-    image: t1,
-  },
-  {
-    title: "All Certificates Collection",
-    category: "Gallery",
-    image: co1,
-  },
-  {
-    title: "Achievements & Moments",
-    category: "Gallery",
-    image: co2,
-  },
+  { title: "World Book of Records — London", category: "World Record", image: c1 },
+  { title: "Assist World Records", category: "World Record", image: c2 },
+  { title: "Guinness World Records", category: "World Record", image: c3 },
+  { title: "India Book of Records", category: "National Record", image: c4 },
+  { title: "Asia Book of Records", category: "Continental Record", image: c5 },
+  { title: "Rotary Club — Young Scientist 2021", category: "Award", image: c6 },
+  { title: "World Records Union", category: "World Record", image: u1 },
+  { title: "AI-ML Virtual Internship — Google for Developers", category: "Internship", image: i1 },
+  { title: "Oracle Certified DevOps Professional", category: "Certification", image: o1 },
+  { title: "NCERT Exam — KS Rangasamy College", category: "Achievement", image: t1 },
+  { title: "All Certificates Collection", category: "Gallery", image: co1 },
+  { title: "Achievements & Moments", category: "Gallery", image: co2 },
 ];
 
 const Certificates = () => {
@@ -131,19 +143,74 @@ const Certificates = () => {
         </div>
       </section>
 
-      {/* Summary */}
-      <section className="py-20 border-t border-border/30">
+      {/* Certification Timeline */}
+      <section className="py-16 border-t border-border/20">
         <div className="section-container">
-          <div className="grid grid-cols-3 gap-px bg-border/30 max-w-2xl mx-auto">
+          <AnimatedSection className="mb-10">
+            <span className="text-[10px] font-sans tracking-[0.3em] uppercase text-accent mb-2 block">Journey</span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-light text-foreground">
+              Certification <em className="italic">timeline</em>
+            </h2>
+          </AnimatedSection>
+
+          <div className="relative max-w-3xl">
+            <div className="absolute left-[18px] top-0 bottom-0 w-px bg-border/30" />
+
+            {certTimeline.map((group, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+                className="relative pl-12 pb-8 last:pb-0"
+              >
+                {/* Dot */}
+                <div className="absolute left-2.5 top-1 w-[14px] h-[14px] rounded-full border-2 border-accent/40 bg-background z-10" />
+
+                <div className="flex flex-col gap-2">
+                  <div className="flex items-center gap-3">
+                    <span className="font-serif text-lg font-light text-accent">{group.year}</span>
+                    <group.icon className="w-4 h-4 text-accent/50" />
+                  </div>
+                  <div className="bg-card/50 rounded-xl p-4 border border-border/15 space-y-1.5">
+                    {group.items.map((item, j) => (
+                      <motion.div
+                        key={j}
+                        initial={{ opacity: 0, x: -10 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: i * 0.1 + j * 0.04 }}
+                        className="flex items-start gap-2 group/item"
+                      >
+                        <span className="w-1 h-1 rounded-full bg-accent/40 mt-1.5 flex-shrink-0" />
+                        <span className="text-xs text-muted-foreground group-hover/item:text-foreground transition-colors duration-300">
+                          {item}
+                        </span>
+                      </motion.div>
+                    ))}
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Summary */}
+      <section className="py-16 border-t border-border/30">
+        <div className="section-container">
+          <div className="grid grid-cols-4 gap-px bg-border/30 max-w-2xl mx-auto">
             {[
               { num: "84+", label: "Certificates" },
               { num: "06+", label: "World Records" },
               { num: "12+", label: "National Awards" },
+              { num: "10+", label: "Internships" },
             ].map((stat, i) => (
               <AnimatedSection key={i} delay={i * 0.1}>
-                <div className="bg-background p-8 text-center elegant-card">
-                  <p className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-1">{stat.num}</p>
-                  <p className="text-[10px] sm:text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground">
+                <div className="bg-background p-6 text-center elegant-card">
+                  <p className="font-serif text-xl sm:text-2xl font-light text-foreground mb-1">{stat.num}</p>
+                  <p className="text-[9px] sm:text-[10px] font-sans tracking-[0.2em] uppercase text-muted-foreground">
                     {stat.label}
                   </p>
                 </div>
