@@ -41,14 +41,14 @@ const Contact = () => {
   return (
     <PageLayout>
       {/* Hero Banner */}
-      <section className="relative pt-28 pb-16 border-b border-border/20">
+      <section className="relative pt-20 sm:pt-28 pb-10 sm:pb-16 border-b border-border/20">
         <div className="section-container">
           <AnimatedSection>
-            <span className="section-label">Get in Touch</span>
-            <h1 className="section-title">
+            <span className="section-label text-[7px] sm:text-xs">Get in Touch</span>
+            <h1 className="font-serif text-base sm:text-3xl lg:text-4xl font-light text-foreground leading-tight">
               Contact <em className="italic font-light">Me</em>
             </h1>
-            <p className="text-xs text-muted-foreground max-w-md mt-4 leading-relaxed">
+            <p className="text-[9px] sm:text-xs text-muted-foreground max-w-md mt-2 sm:mt-4 leading-relaxed">
               Feel free to reach out for collaborations, research opportunities, or just a friendly conversation about science and technology.
             </p>
           </AnimatedSection>
