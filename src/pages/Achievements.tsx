@@ -51,17 +51,18 @@ const gallery = [
 ];
 
 const achievements = [
-  { num: "01", tag: "Rocketry", title: "Rhumi 1 Mission", description: "Successfully designed and launched India's first hybrid rocket, gaining national and international recognition." },
-  { num: "02", tag: "Satellite", title: "Femto Satellite Launch", description: "Led the development and launch of femto satellites as part of the 100 Femto Satellite Payload Cubes Challenge." },
-  { num: "03", tag: "Award", title: "TNSF Young Scientist Award", description: "Received the Tamil Nadu Science Forum Young Scientist Award for outstanding contributions to science and innovation." },
-  { num: "04", tag: "Media", title: "BBC News Feature", description: "Featured in BBC News for the Rhumi 1 Mission and contributions to rocket science and space technology." },
-  { num: "05", tag: "International", title: "Russia Trip — Rocket Science Analysis", description: "Traveled to Russia for advanced rocket science analysis, gaining hands-on experience and international exposure in space technology." },
-  { num: "06", tag: "Hackathon", title: "NASA International Space Apps Challenge", description: "Finalized as a team for the NASA International Space Hackathon, competing among 58,000 participants from 152 countries." },
-  { num: "07", tag: "Award", title: "Naanmuthalvan Niralthiruvizha — ₹10,000 Winners", description: "Won ₹10,000 prize at the Tamil Nadu Skill Development Corporation's Naanmuthalvan Niralthiruvizha event." },
+  { num: "01", tag: "Rocketry", title: "Rhumi 1 Mission", description: "Successfully designed and launched India's first hybrid rocket, gaining national and international recognition.", icon: "🚀" },
+  { num: "02", tag: "Satellite", title: "Femto Satellite Launch", description: "Led the development and launch of femto satellites as part of the 100 Femto Satellite Payload Cubes Challenge.", icon: "🛰️" },
+  { num: "03", tag: "Award", title: "TNSF Young Scientist Award", description: "Received the Tamil Nadu Science Forum Young Scientist Award for outstanding contributions to science and innovation.", icon: "🏆" },
+  { num: "04", tag: "Media", title: "BBC News Feature", description: "Featured in BBC News for the Rhumi 1 Mission and contributions to rocket science and space technology.", icon: "📺" },
+  { num: "05", tag: "International", title: "Russia Trip — Rocket Science", description: "Traveled to Russia for advanced rocket science analysis, gaining hands-on experience and international exposure.", icon: "🌍" },
+  { num: "06", tag: "Hackathon", title: "NASA Space Apps Challenge", description: "Finalized for NASA International Space Hackathon — 58,000 participants from 152 countries.", icon: "🧑‍🚀" },
+  { num: "07", tag: "Award", title: "Naanmuthalvan — ₹10,000 Winners", description: "Won ₹10,000 prize at Tamil Nadu Skill Development Corporation's Naanmuthalvan Niralthiruvizha.", icon: "🥇" },
 ];
 
 const Achievements = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
     <PageLayout>
@@ -77,29 +78,61 @@ const Achievements = () => {
         </div>
       </section>
 
-      {/* Achievement list */}
-      <section className="py-4">
+      {/* Achievement cards - Modern grid */}
+      <section className="py-6">
         <div className="section-container">
-          {achievements.map((item, i) => (
-            <AnimatedSection key={i} delay={i * 0.05}>
-              <div className="flex flex-row gap-3 py-3 border-b border-border/15 group items-start">
-                <span className="font-serif text-base font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 w-8">
-                  {item.num}
-                </span>
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-0.5 flex-wrap">
-                    <span className="text-[8px] font-sans tracking-[0.15em] uppercase text-accent border border-accent/20 px-1.5 py-px">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {achievements.map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 40, scale: 0.95 }}
+                whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                viewport={{ once: true, margin: "-50px" }}
+                transition={{ duration: 0.5, delay: i * 0.08, ease: [0.25, 0.46, 0.45, 0.94] }}
+                whileHover={{ y: -6, scale: 1.02 }}
+                onHoverStart={() => setHoveredIndex(i)}
+                onHoverEnd={() => setHoveredIndex(null)}
+                className="relative group cursor-pointer"
+              >
+                <div className="relative overflow-hidden rounded-xl border border-border/20 bg-card p-5 h-full transition-all duration-500 group-hover:border-accent/40 group-hover:shadow-xl group-hover:shadow-accent/5">
+                  {/* Gradient overlay on hover */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+
+                  {/* Icon + tag */}
+                  <div className="relative z-10 flex items-start justify-between mb-3">
+                    <motion.span
+                      className="text-3xl"
+                      animate={hoveredIndex === i ? { scale: [1, 1.2, 1], rotate: [0, 10, -10, 0] } : {}}
+                      transition={{ duration: 0.5 }}
+                    >
+                      {item.icon}
+                    </motion.span>
+                    <span className="text-[9px] font-sans tracking-[0.2em] uppercase text-accent/70 border border-accent/15 px-2 py-0.5 rounded-full bg-accent/5">
                       {item.tag}
                     </span>
                   </div>
-                  <h3 className="font-serif text-xs font-light text-foreground group-hover:text-foreground/80 transition-colors duration-500">
-                    {item.title}
-                  </h3>
-                  <p className="text-[10px] text-muted-foreground leading-relaxed max-w-2xl">{item.description}</p>
+
+                  {/* Content */}
+                  <div className="relative z-10">
+                    <h3 className="font-serif text-sm font-medium text-foreground mb-1.5 group-hover:text-accent transition-colors duration-300">
+                      {item.title}
+                    </h3>
+                    <p className="text-[11px] text-muted-foreground leading-relaxed">
+                      {item.description}
+                    </p>
+                  </div>
+
+                  {/* Bottom accent line */}
+                  <motion.div
+                    className="absolute bottom-0 left-0 h-[2px] bg-gradient-to-r from-accent via-primary to-accent"
+                    initial={{ width: "0%" }}
+                    animate={{ width: hoveredIndex === i ? "100%" : "0%" }}
+                    transition={{ duration: 0.4, ease: "easeOut" }}
+                  />
                 </div>
-              </div>
-            </AnimatedSection>
-          ))}
+              </motion.div>
+            ))}
+          </div>
         </div>
       </section>
 
