@@ -35,7 +35,7 @@ const Index = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            <h1 className="font-serif text-6xl sm:text-8xl lg:text-9xl font-light text-foreground leading-none tracking-tight mb-4">
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-foreground leading-none tracking-tight mb-4">
               THARUN
               <br />
               <span className="text-foreground/70">KUMAR</span>
@@ -76,7 +76,7 @@ const Index = () => {
                 <em className="font-serif font-light italic text-foreground/70">space & technology</em>
               </h2>
               <div className="divider mx-auto mb-8" />
-              <p className="text-base sm:text-lg font-sans text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-10">
+              <p className="text-sm font-sans text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-10">
                 Trained under Padma Shri Dr. A. Sivathanu Pillai, I've led India's first 
                 Femto Satellite program with 5 global recognitions and developed India's first 
                 hybrid rocket. Now combining aerospace expertise with AI & Machine Learning.
@@ -119,12 +119,12 @@ const Index = () => {
               },
             ].map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.12}>
-                <div className="elegant-card p-10 sm:p-12 h-full bg-background">
-                  <span className="font-serif text-5xl sm:text-6xl font-light text-foreground/15 block mb-6">
+                <div className="elegant-card p-8 sm:p-10 h-full bg-background">
+                  <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/15 block mb-4">
                     {item.num}
                   </span>
-                  <h3 className="font-serif text-2xl font-light text-foreground mb-3">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
+                  <h3 className="font-serif text-lg font-light text-foreground mb-2">{item.title}</h3>
+                  <p className="text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
               </AnimatedSection>
             ))}
@@ -159,14 +159,14 @@ const Index = () => {
                 Science meets <em className="italic font-light">innovation</em>
               </h2>
               <div className="divider mb-8" />
-              <p className="text-muted-foreground leading-relaxed mb-6">
+              <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                 I completed a 4-year specialization in rocket technology and led India's first 
                 Femto Satellite program earning five prestigious global recognitions. My work 
                 spans AI projects like 'Power Pulse' recognized by AICTE, hybrid rocket 
                 development, and full-stack engineering.
               </p>
               <blockquote className="border-l border-foreground/20 pl-6 mb-8">
-                <p className="font-serif text-xl italic text-foreground/70 leading-relaxed">
+                <p className="font-serif text-base italic text-foreground/70 leading-relaxed">
                   "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
                 </p>
                 <cite className="block text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mt-4 not-italic">
@@ -187,7 +187,7 @@ const Index = () => {
         <div className="section-container text-center">
           <AnimatedSection>
             <span className="section-label">Contact</span>
-            <h2 className="font-serif text-5xl sm:text-7xl font-light text-foreground mb-8">
+            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-6">
               Let's <em className="italic">connect</em>
             </h2>
             <div className="divider mx-auto mb-10" />

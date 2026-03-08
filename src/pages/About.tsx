@@ -53,7 +53,7 @@ const About = () => (
             <span className="text-xs font-sans tracking-[0.25em] uppercase text-accent mb-4 block">
               BE.CSE (AI & ML)
             </span>
-            <h2 className="font-serif text-4xl sm:text-5xl font-light text-foreground mb-2 leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-2 leading-tight">
               Mr. R. TharunKumar
             </h2>
             <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-10">
@@ -98,10 +98,10 @@ const About = () => (
           {expertise.map((item, i) => (
             <AnimatedSection key={i} delay={i * 0.1}>
               <div className="elegant-card p-10 h-full bg-background">
-                <span className="font-serif text-4xl font-light text-foreground/10 block mb-4">
+                <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/10 block mb-3">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="font-serif text-2xl font-light text-foreground mb-3">{item.title}</h3>
+                <h3 className="font-serif text-lg font-light text-foreground mb-2">{item.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
               </div>
             </AnimatedSection>
@@ -124,11 +124,11 @@ const About = () => (
           {timeline.map((item, i) => (
             <AnimatedSection key={i} delay={i * 0.1}>
               <div className="flex gap-8 sm:gap-12 py-8 border-b border-border/20 group">
-                <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/20 group-hover:text-foreground/50 transition-colors duration-500 flex-shrink-0 w-20">
+                <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/20 group-hover:text-foreground/50 transition-colors duration-500 flex-shrink-0 w-16">
                   {item.year}
                 </span>
                 <div>
-                  <h3 className="font-serif text-xl sm:text-2xl font-light text-foreground mb-1">{item.title}</h3>
+                  <h3 className="font-serif text-base sm:text-lg font-light text-foreground mb-1">{item.title}</h3>
                   <p className="text-sm text-muted-foreground">{item.detail}</p>
                 </div>
               </div>

@@ -62,7 +62,7 @@ const Achievements = () => (
           <AnimatedSection key={i} delay={i * 0.08}>
             <div className="flex flex-col sm:flex-row gap-6 sm:gap-12 py-12 border-b border-border/20 group">
               {/* Number */}
-              <span className="font-serif text-5xl sm:text-7xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-28">
+              <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-20">
                 {item.num}
               </span>
 
@@ -73,7 +73,7 @@ const Achievements = () => (
                     {item.tag}
                   </span>
                 </div>
-                <h3 className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-3 group-hover:text-foreground/80 transition-colors duration-500">
+                <h3 className="font-serif text-lg sm:text-xl font-light text-foreground mb-2 group-hover:text-foreground/80 transition-colors duration-500">
                   {item.title}
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
@@ -91,7 +91,7 @@ const Achievements = () => (
       <div className="section-container text-center">
         <AnimatedSection>
           <span className="section-label">Featured</span>
-          <h2 className="font-serif text-5xl sm:text-7xl font-light text-foreground mb-4">
+          <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-4">
             Featured in <em className="italic">BBC News</em>
           </h2>
           <div className="divider mx-auto mb-6" />

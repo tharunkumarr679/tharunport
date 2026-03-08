@@ -13,7 +13,7 @@ const Footer = () => (
       <div className="flex flex-col md:flex-row justify-between items-center gap-8">
         {/* Brand */}
         <div className="text-center md:text-left">
-          <p className="font-serif text-2xl font-light text-foreground mb-1">TharunKumar R</p>
+          <p className="font-serif text-lg font-light text-foreground mb-1">TharunKumar R</p>
           <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground">
             Young Scientist & Innovator
           </p>
