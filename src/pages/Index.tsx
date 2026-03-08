@@ -159,7 +159,7 @@ const Index = () => {
                 Science meets <em className="italic font-light">innovation</em>
               </h2>
               <div className="divider mb-8" />
-              <p className="text-muted-foreground leading-relaxed mb-6">
+              <p className="text-sm text-muted-foreground leading-relaxed mb-6">
                 I completed a 4-year specialization in rocket technology and led India's first 
                 Femto Satellite program earning five prestigious global recognitions. My work 
                 spans AI projects like 'Power Pulse' recognized by AICTE, hybrid rocket 
