@@ -35,14 +35,14 @@ const Index = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-foreground leading-none tracking-tight mb-4">
+            <h1 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-light text-foreground leading-none tracking-tight mb-3">
               THARUNKUMAR <span className="text-foreground/70">R</span>
             </h1>
             <motion.p
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 1, duration: 0.8 }}
-              className="text-sm font-sans tracking-[0.25em] uppercase text-foreground/50 mt-6"
+              className="text-[10px] sm:text-xs font-sans tracking-[0.25em] uppercase text-foreground/50 mt-4"
             >
               Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
             </motion.p>
