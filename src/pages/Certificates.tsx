@@ -87,7 +87,7 @@ const Certificates = () => (
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div className="flex-1">
-                <h3 className="font-serif text-lg sm:text-xl font-light text-foreground group-hover:text-foreground/80 transition-colors">
+                <h3 className="font-serif text-base sm:text-lg font-light text-foreground group-hover:text-foreground/80 transition-colors">
                   {cert.title}
                 </h3>
                 <p className="text-xs text-muted-foreground mt-0.5">{cert.detail}</p>
