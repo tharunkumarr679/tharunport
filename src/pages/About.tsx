@@ -96,7 +96,7 @@ const About = () => {
               </motion.span>
 
               <h1 className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-3 leading-[1.15]">
-                Mr. R. <em className="italic text-accent">TharunKumar</em>
+                Er. R. <em className="italic text-accent">TharunKumar</em>
               </h1>
 
               <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-6">
