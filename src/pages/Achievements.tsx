@@ -14,45 +14,6 @@ import s2 from "@/assets/s2.jpg";
 import s3 from "@/assets/s3.jpg";
 import co2_2 from "@/assets/co2-2.jpg";
 
-const achievements = [
-  {
-    num: "01",
-    title: "Femto Satellite — Space Zone India",
-    description: "Complete journey in rocket science and space technology. Led as student representative for Ranipet District. Successfully launched India's first Femto Satellite earning 5 world records.",
-    tag: "Satellite",
-  },
-  {
-    num: "02",
-    title: "Rhumi 1 Mission — BBC News",
-    description: "Groundbreaking contributions to rocket science showcased globally with coverage by BBC News. Innovative efforts and key milestones recognized internationally.",
-    tag: "International",
-  },
-  {
-    num: "03",
-    title: "Rocket Science Training — Russia",
-    description: "Milestones achieved during training in Russia reflecting dedication, innovation, and passion for space technology with recognition from renowned international experts.",
-    tag: "Research",
-  },
-  {
-    num: "04",
-    title: "India's First Hybrid Rocket",
-    description: "Developed under the Dr. A.P.J. Abdul Kalam SLV Mission. Demonstrated innovative engineering and sustainable fuel technology for next-generation propulsion.",
-    tag: "First in India",
-  },
-  {
-    num: "05",
-    title: "District Collector Recognition",
-    description: "Honorable District Collector Valamathi personally invited and appreciated our efforts and contributions in the field of science and technology.",
-    tag: "Recognition",
-  },
-  {
-    num: "06",
-    title: "Power Pulse — AI Project",
-    description: "Artificial Intelligence project recognized by Naan Mudhalvan and AICTE for innovative application of machine learning to solve real-world problems.",
-    tag: "AI / ML",
-  },
-];
-
 const gallery = [
   { image: a1, title: "TNSF Young Scientist Award", category: "Award" },
   { image: a2, title: "Awards & Trophies Collection", category: "Gallery" },
@@ -100,9 +61,7 @@ const Achievements = () => {
                   <h3 className="font-serif text-lg sm:text-xl font-light text-foreground mb-2 group-hover:text-foreground/80 transition-colors duration-500">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
-                    {item.description}
-                  </p>
+                  <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">{item.description}</p>
                 </div>
               </div>
             </AnimatedSection>
@@ -159,8 +118,8 @@ const Achievements = () => {
             </h2>
             <div className="divider mx-auto mb-6" />
             <p className="text-muted-foreground max-w-lg mx-auto leading-relaxed">
-              Our Rhumi 1 Mission and contributions to rocket science gained international 
-              media attention and coverage by BBC News.
+              Our Rhumi 1 Mission and contributions to rocket science gained international media attention and coverage
+              by BBC News.
             </p>
           </AnimatedSection>
         </div>
