@@ -73,7 +73,7 @@ const Index = () => {
             >
               {[
                 { value: "6+", label: "World Records" },
-                { value: "4+", label: "Rocketry" },
+                { value: "12+", label: "National Awards" },
                 { value: "14+", label: "Projects" },
                 { value: "84+", label: "Certifications" },
               ].map((stat, i) => (
