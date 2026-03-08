@@ -31,12 +31,12 @@ const Navbar = () => {
     >
       <div className="section-container flex items-center justify-between h-12">
         {/* Nav links on LEFT */}
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="hidden md:flex items-center gap-4">
           {links.map((link) => (
             <Link
               key={link.to}
               to={link.to}
-              className={`nav-link font-sans text-[11px] py-1 ${
+              className={`nav-link font-sans text-[10px] py-1 ${
                 location.pathname === link.to ? "active" : ""
               }`}
             >
