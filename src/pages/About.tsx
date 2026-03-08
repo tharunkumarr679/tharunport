@@ -101,7 +101,7 @@ const About = () => (
                 <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/10 block mb-3">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="font-serif text-2xl font-light text-foreground mb-3">{item.title}</h3>
+                <h3 className="font-serif text-lg font-light text-foreground mb-2">{item.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
               </div>
             </AnimatedSection>
