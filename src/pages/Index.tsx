@@ -29,22 +29,22 @@ const Index = () => {
         <div className="absolute inset-0 hero-overlay" />
 
         {/* Content at bottom */}
-        <div className="relative z-10 section-container w-full pb-20 sm:pb-24">
-          <div className="flex items-end justify-between gap-8">
+        <div className="relative z-10 section-container w-full pb-12 sm:pb-24">
+          <div className="flex items-end justify-between gap-4 sm:gap-8">
             {/* Left: Name & Quote */}
             <motion.div
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.8 }}
             >
-              <h1 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-light text-foreground leading-none tracking-tight mb-3">
+              <h1 className="font-serif text-lg sm:text-3xl lg:text-4xl font-light text-foreground leading-none tracking-tight mb-2 sm:mb-3">
                 THARUNKUMAR <span className="text-foreground/70">R</span>
               </h1>
               <motion.p
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1, duration: 0.8 }}
-                className="text-[8px] sm:text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/40 mt-2"
+                className="text-[6px] sm:text-[9px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-foreground/40 mt-1 sm:mt-2"
               >
                 Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
               </motion.p>
@@ -53,12 +53,12 @@ const Index = () => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1.1, duration: 0.8 }}
-                className="mt-6 border-l-2 border-foreground/20 pl-4 max-w-md"
+                className="mt-3 sm:mt-6 border-l border-foreground/20 pl-3 sm:pl-4 max-w-md"
               >
-                <p className="font-serif text-sm italic text-foreground/50 leading-relaxed">
+                <p className="font-serif text-[10px] sm:text-sm italic text-foreground/50 leading-relaxed">
                   "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
                 </p>
-                <cite className="block text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/30 mt-2 not-italic">
+                <cite className="block text-[7px] sm:text-[9px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-foreground/30 mt-1 sm:mt-2 not-italic">
                   — Dr. A.P.J. Abdul Kalam
                 </cite>
               </motion.blockquote>
