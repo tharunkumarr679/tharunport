@@ -47,6 +47,21 @@ const Index = () => {
               Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
             </motion.p>
 
+            {/* APJ Kalam Quote */}
+            <motion.blockquote
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 1.1, duration: 0.8 }}
+              className="mt-6 border-l-2 border-foreground/20 pl-4 max-w-md"
+            >
+              <p className="font-serif text-sm italic text-foreground/50 leading-relaxed">
+                "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
+              </p>
+              <cite className="block text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/30 mt-2 not-italic">
+                — Dr. A.P.J. Abdul Kalam
+              </cite>
+            </motion.blockquote>
+
             {/* Stats below name */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
