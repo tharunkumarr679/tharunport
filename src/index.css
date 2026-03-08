@@ -63,7 +63,7 @@
 
 @layer components {
   .section-container {
-    @apply max-w-7xl mx-auto px-6 sm:px-10 lg:px-16;
+    @apply max-w-7xl mx-auto px-4 sm:px-10 lg:px-16;
   }
 
   /* Elegant nav link with underline animation */

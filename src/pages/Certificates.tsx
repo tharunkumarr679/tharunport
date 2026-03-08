@@ -197,9 +197,9 @@ const Certificates = () => {
       </section>
 
       {/* Summary */}
-      <section className="py-16 border-t border-border/30">
+      <section className="py-10 sm:py-16 border-t border-border/30">
         <div className="section-container">
-          <div className="grid grid-cols-4 gap-px bg-border/30 max-w-2xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-border/30 max-w-2xl mx-auto">
             {[
               { num: "84+", label: "Certificates" },
               { num: "06+", label: "World Records" },
@@ -207,9 +207,9 @@ const Certificates = () => {
               { num: "10+", label: "Internships" },
             ].map((stat, i) => (
               <AnimatedSection key={i} delay={i * 0.1}>
-                <div className="bg-background p-6 text-center elegant-card">
-                  <p className="font-serif text-xl sm:text-2xl font-light text-foreground mb-1">{stat.num}</p>
-                  <p className="text-[9px] sm:text-[10px] font-sans tracking-[0.2em] uppercase text-muted-foreground">
+                <div className="bg-background p-4 sm:p-6 text-center elegant-card">
+                  <p className="font-serif text-lg sm:text-2xl font-light text-foreground mb-1">{stat.num}</p>
+                  <p className="text-[7px] sm:text-[10px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-muted-foreground">
                     {stat.label}
                   </p>
                 </div>
