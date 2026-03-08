@@ -94,17 +94,6 @@ const About = () => {
                   className="w-full aspect-square object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
-                <motion.div
-                  className="absolute bottom-2 sm:bottom-4 left-2 sm:left-4 right-2 sm:right-4 bg-card/80 backdrop-blur-md rounded-xl p-2 sm:p-3 border border-border/30"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.8, duration: 0.5 }}
-                >
-                  <div className="flex items-center gap-1.5 sm:gap-2">
-                    <Star className="w-3 h-3 sm:w-4 sm:h-4 text-accent fill-accent" />
-                    <span className="text-[9px] sm:text-xs text-foreground font-medium">Rocket Science Student & Young Scientist</span>
-                  </div>
-                </motion.div>
               </div>
             </motion.div>
 
