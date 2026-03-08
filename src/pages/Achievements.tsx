@@ -13,6 +13,9 @@ import s1 from "@/assets/s1.jpg";
 import s2 from "@/assets/s2.jpg";
 import s3 from "@/assets/s3.jpg";
 import co2_2 from "@/assets/co2-2.jpg";
+import n1 from "@/assets/n1.jpg";
+import n2 from "@/assets/n2.jpg";
+import n3 from "@/assets/n3.jpg";
 
 const gallery = [
   { image: a1, title: "TNSF Young Scientist Award", category: "Award" },
@@ -24,6 +27,9 @@ const gallery = [
   { image: s2, title: "India's First Hybrid Rocket — Sun News", category: "Media" },
   { image: s3, title: "100 Femto Satellite — Payload Cubes Challenge", category: "Satellite" },
   { image: co2_2, title: "All Achievements & Moments", category: "Gallery" },
+  { image: n1, title: "NASA International Space Apps Challenge — Finalist", category: "Hackathon" },
+  { image: n2, title: "Naanmuthalvan Niralthiruvizha — ₹10,000 Winners", category: "Award" },
+  { image: n3, title: "Earth & Space Hackathon — Award Ceremony", category: "Hackathon" },
 ];
 
 const achievements = [
