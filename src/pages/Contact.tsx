@@ -56,25 +56,26 @@ const Contact = () => {
       </section>
 
       {/* Contact Details + Form */}
-      <section className="py-20">
+      <section className="py-10 sm:py-20">
         <div className="section-container">
-          <div className="grid md:grid-cols-5 gap-16">
+          <div className="grid md:grid-cols-5 gap-8 sm:gap-16">
             {/* Left: Contact Info */}
-            <div className="md:col-span-2 space-y-10">
+            <div className="md:col-span-2 space-y-6 sm:space-y-10">
               <AnimatedSection delay={0.1}>
-                <h2 className="font-serif text-lg font-light text-foreground mb-8">
+                <h2 className="font-serif text-sm sm:text-lg font-light text-foreground mb-4 sm:mb-8">
                   Contact <em className="italic">Details</em>
                 </h2>
               </AnimatedSection>
 
               {contactInfo.map((item, i) => (
                 <AnimatedSection key={i} delay={0.15 + i * 0.08}>
-                  <div className="flex items-start gap-4 group">
-                    <div className="w-8 h-8 flex items-center justify-center border border-border/30 group-hover:border-foreground/30 transition-colors">
-                      <item.icon size={14} className="text-foreground/40 group-hover:text-foreground/70 transition-colors" />
+                  <div className="flex items-start gap-3 sm:gap-4 group">
+                    <div className="w-6 h-6 sm:w-8 sm:h-8 flex items-center justify-center border border-border/30 group-hover:border-foreground/30 transition-colors">
+                      <item.icon size={12} className="sm:hidden text-foreground/40 group-hover:text-foreground/70 transition-colors" />
+                      <item.icon size={14} className="hidden sm:block text-foreground/40 group-hover:text-foreground/70 transition-colors" />
                     </div>
                     <div>
-                      <h3 className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground mb-1">
+                      <h3 className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground mb-0.5 sm:mb-1">
                         {item.title}
                       </h3>
                       {item.href ? (
@@ -82,12 +83,12 @@ const Contact = () => {
                           href={item.href}
                           target={item.external ? "_blank" : undefined}
                           rel={item.external ? "noopener noreferrer" : undefined}
-                          className="text-xs text-foreground/70 hover:text-foreground transition-colors"
+                          className="text-[10px] sm:text-xs text-foreground/70 hover:text-foreground transition-colors"
                         >
                           {item.value}
                         </a>
                       ) : (
-                        <p className="text-xs text-foreground/70">{item.value}</p>
+                        <p className="text-[10px] sm:text-xs text-foreground/70">{item.value}</p>
                       )}
                     </div>
                   </div>
@@ -96,14 +97,14 @@ const Contact = () => {
 
               {/* Availability */}
               <AnimatedSection delay={0.6}>
-                <div className="border border-border/20 p-6 mt-6">
-                  <div className="flex items-center gap-2 mb-3">
-                    <span className="w-2 h-2 rounded-full bg-green-500/80 animate-pulse" />
-                    <span className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
+                <div className="border border-border/20 p-4 sm:p-6 mt-4 sm:mt-6">
+                  <div className="flex items-center gap-2 mb-2 sm:mb-3">
+                    <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-green-500/80 animate-pulse" />
+                    <span className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
                       Available for Opportunities
                     </span>
                   </div>
-                  <p className="text-[11px] text-muted-foreground leading-relaxed">
+                  <p className="text-[9px] sm:text-[11px] text-muted-foreground leading-relaxed">
                     Currently open to research collaborations, internships, and innovative projects in AI, Rocketry & Satellite Science.
                   </p>
                 </div>
