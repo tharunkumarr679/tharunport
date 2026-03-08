@@ -6,10 +6,22 @@ import AnimatedSection from "@/components/AnimatedSection";
 import tarunImg from "@/assets/tarun.jpg";
 
 const expertise = [
-  { title: "Rocket Science", desc: "4-year specialization under Padma Shri Dr. A. Sivathanu Pillai, renowned ISRO scientist" },
-  { title: "Satellite Technology", desc: "Led India's first Femto Satellite program with 5 world records including Guinness" },
-  { title: "Artificial Intelligence", desc: "AI/ML projects including 'Power Pulse' recognized by Naan Mudhalvan & AICTE" },
-  { title: "Full-Stack Development", desc: "Building modern web applications with cutting-edge technologies and frameworks" },
+  {
+    title: "Rocket Science",
+    desc: "4-year specialization under Padma Shri Dr. A. Sivathanu Pillai, renowned ISRO scientist",
+  },
+  {
+    title: "Satellite Technology",
+    desc: "Led India's first Femto Satellite program with 5 world records including Guinness",
+  },
+  {
+    title: "Artificial Intelligence",
+    desc: "AI/ML projects including 'Power Pulse' recognized by Naan Mudhalvan & AICTE",
+  },
+  {
+    title: "Full-Stack Development",
+    desc: "Building modern web applications with cutting-edge technologies and frameworks",
+  },
 ];
 
 const timeline = [
@@ -54,7 +66,7 @@ const About = () => (
               BE.CSE (AI & ML)
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-2 leading-tight">
-              Mr. R. TharunKumar R
+              Mr. R. TharunKumar
             </h2>
             <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-10">
               Young Scientist &nbsp;·&nbsp; Rocket Science Student
@@ -62,21 +74,19 @@ const About = () => (
 
             <div className="space-y-6 text-muted-foreground leading-relaxed">
               <p>
-                I have completed a 4-year specialization in rocket technology, trained under 
-                Padma Shri, Padma Bhushan Dr. A. Sivathanu Pillai, a renowned ISRO scientist. 
-                I have led India's first Femto Satellite program, earning five prestigious 
-                global recognitions, including Guinness World Records and Asian Book of Records.
+                I have completed a 4-year specialization in rocket technology, trained under Padma Shri, Padma Bhushan
+                Dr. A. Sivathanu Pillai, a renowned ISRO scientist. I have led India's first Femto Satellite program,
+                earning five prestigious global recognitions, including Guinness World Records and Asian Book of
+                Records.
               </p>
               <p>
-                I developed India's first hybrid rocket under the Dr. A.P.J. Abdul Kalam 
-                SLV Mission. Alongside my aerospace achievements, I have worked on multiple 
-                Artificial Intelligence projects, including the 'Power Pulse' project, recently 
-                recognized by Naan Mudhalvan and AICTE.
+                I developed India's first hybrid rocket under the Dr. A.P.J. Abdul Kalam SLV Mission. Alongside my
+                aerospace achievements, I have worked on multiple Artificial Intelligence projects, including the 'Power
+                Pulse' project, recently recognized by Naan Mudhalvan and AICTE.
               </p>
               <p>
-                Skilled in AI, Machine Learning, and Full-Stack Development, I aim to combine 
-                technology and innovation to create impactful solutions for the future of space 
-                exploration and advanced computing.
+                Skilled in AI, Machine Learning, and Full-Stack Development, I aim to combine technology and innovation
+                to create impactful solutions for the future of space exploration and advanced computing.
               </p>
             </div>
           </AnimatedSection>
