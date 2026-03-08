@@ -27,14 +27,14 @@ const Navbar = () => {
         scrolled ? "bg-background/90 backdrop-blur-md" : "bg-transparent"
       }`}
     >
-      <div className="section-container flex items-center justify-between h-20">
+      <div className="section-container flex items-center justify-between h-12">
         {/* Nav links on LEFT */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-6">
           {links.map((link) => (
             <Link
               key={link.to}
               to={link.to}
-              className={`nav-link font-sans py-2 ${
+              className={`nav-link font-sans text-[11px] py-1 ${
                 location.pathname === link.to ? "active" : ""
               }`}
             >
@@ -49,12 +49,12 @@ const Navbar = () => {
           className="md:hidden text-foreground/70 hover:text-foreground transition-colors"
           aria-label="Toggle menu"
         >
-          {open ? <X size={22} /> : <Menu size={22} />}
+          {open ? <X size={18} /> : <Menu size={18} />}
         </button>
 
         {/* Logo on RIGHT */}
         <Link to="/" className="group">
-          <span className="font-serif text-xl sm:text-2xl font-light tracking-wide text-foreground transition-opacity duration-500 group-hover:opacity-70">
+          <span className="font-serif text-sm font-light tracking-wide text-foreground transition-opacity duration-500 group-hover:opacity-70">
             THARUN<span className="font-light text-muted-foreground">KUMAR</span>
           </span>
         </Link>
