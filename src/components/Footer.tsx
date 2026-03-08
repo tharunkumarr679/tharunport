@@ -5,7 +5,7 @@ import logoImg from "@/assets/logo.png";
 
 const socials = [
   { icon: Linkedin, href: "https://www.linkedin.com/in/tharunkumar-r-743b62271/", label: "LinkedIn" },
-  { icon: Instagram, href: "https://www.instagram.com/study_boy_tharun/", label: "Instagram" },
+  { icon: Instagram, href: "https://www.instagram.com/study_boy_tharun/?igsh=OGU0MmVlOWVjOQ%3D%3D#", label: "Instagram" },
   { icon: Mail, href: "mailto:tharunramesh543@gmail.com", label: "Email" },
   { icon: Phone, href: "tel:+917708413624", label: "Call" },
 ];
