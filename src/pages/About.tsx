@@ -1,5 +1,5 @@
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star, Shield, Globe } from "lucide-react";
+import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star, Shield, Globe, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useRef, useState } from "react";
 import PageLayout from "@/components/PageLayout";
