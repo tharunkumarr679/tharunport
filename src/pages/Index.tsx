@@ -72,10 +72,10 @@ const Index = () => {
               className="hidden sm:grid grid-cols-2 gap-x-6 gap-y-4"
             >
               {[
-                { value: "5+", label: "World Records" },
+                { value: "6+", label: "World Records" },
                 { value: "4+", label: "Years in Rocketry" },
                 { value: "14+", label: "Projects" },
-                { value: "10+", label: "Certifications" },
+                { value: "84+", label: "Certifications" },
               ].map((stat, i) => (
                 <motion.div
                   key={i}
