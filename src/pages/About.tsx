@@ -36,8 +36,8 @@ const expertise = [
 const timeline = [
   { year: "2021", title: "Young Scientist Award", detail: "Tamil Nadu Science Forum & Rotary Club recognition", icon: Award },
   { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Guinness, Asia Book, Space Zone India", icon: Satellite },
-  { year: "2023", title: "Hybrid Rocket · Russia Trip · TNSF Award", detail: "Dr. APJ Abdul Kalam SLV Mission · Russian Space Centre training · TNSF Young Scientist Award", icon: Rocket },
-  { year: "2024", title: "NASA Finalist · Power Pulse AI", detail: "NASA Space Apps Challenge Finalist · AI project recognized by Naan Mudhalvan & AICTE", icon: Brain },
+  { year: "2023", title: "Russia Trip · TNSF Young Scientist Award", detail: "Russian Space Centre training · TNSF Young Scientist Award recognition", icon: Rocket },
+  { year: "2024", title: "Hybrid Rocket · NASA Finalist · Power Pulse AI", detail: "Dr. APJ Abdul Kalam SLV Mission · NASA Space Apps Challenge Finalist · AI project by Naan Mudhalvan & AICTE", icon: Brain },
   { year: "2025", title: "AI/ML Engineering & Innovation", detail: "Full-Stack Development · Building next-gen space tech & AI solutions", icon: Star },
 ];
 
