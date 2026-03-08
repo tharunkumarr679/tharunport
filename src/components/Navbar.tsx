@@ -81,7 +81,7 @@ const Navbar = () => {
                   <Link
                     to={link.to}
                     onClick={() => setOpen(false)}
-                    className={`block py-3 font-sans text-sm tracking-[0.15em] uppercase transition-colors ${
+                    className={`block py-2 font-sans text-xs tracking-[0.15em] uppercase transition-colors ${
                       location.pathname === link.to ? "text-foreground" : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
