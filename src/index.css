@@ -118,7 +118,7 @@
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-3 px-8 py-4 border border-foreground/30 text-foreground text-xs font-sans tracking-[0.2em] uppercase transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-foreground/5 hover:border-foreground/60;
+    @apply inline-flex items-center gap-3 px-8 py-4 border border-foreground/30 text-foreground text-xs font-sans tracking-[0.2em] uppercase transition-all duration-500 hover:bg-foreground/5 hover:border-foreground/60;
   }
   .btn-outline:hover {
     transform: translateY(-1px);
