@@ -55,20 +55,20 @@ const Achievements = () => {
         <div className="section-container">
           {achievements.map((item, i) => (
             <AnimatedSection key={i} delay={i * 0.08}>
-              <div className="flex flex-col sm:flex-row gap-6 sm:gap-12 py-12 border-b border-border/20 group">
-                <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-20">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 py-6 border-b border-border/20 group">
+                <span className="font-serif text-xl sm:text-2xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-12">
                   {item.num}
                 </span>
                 <div className="flex-1">
-                  <div className="flex items-center gap-4 mb-3 flex-wrap">
-                    <span className="text-[11px] font-sans tracking-[0.2em] uppercase text-accent border border-accent/20 px-3 py-1">
+                  <div className="flex items-center gap-3 mb-1.5 flex-wrap">
+                    <span className="text-[9px] font-sans tracking-[0.2em] uppercase text-accent border border-accent/20 px-2 py-0.5">
                       {item.tag}
                     </span>
                   </div>
-                  <h3 className="font-serif text-lg sm:text-xl font-light text-foreground mb-2 group-hover:text-foreground/80 transition-colors duration-500">
+                  <h3 className="font-serif text-sm sm:text-base font-light text-foreground mb-1 group-hover:text-foreground/80 transition-colors duration-500">
                     {item.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">{item.description}</p>
+                  <p className="text-xs text-muted-foreground leading-relaxed max-w-2xl">{item.description}</p>
                 </div>
               </div>
             </AnimatedSection>
