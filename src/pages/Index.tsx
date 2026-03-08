@@ -46,7 +46,7 @@ const Index = () => {
                 transition={{ delay: 1, duration: 0.8 }}
                 className="text-[6px] sm:text-[9px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-foreground/40 mt-1 sm:mt-2"
               >
-                Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
+                Young Scientist &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; AI Engineer
               </motion.p>
 
               <motion.blockquote
