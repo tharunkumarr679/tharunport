@@ -39,7 +39,7 @@ const Achievements = () => {
   return (
     <PageLayout>
       {/* Page header */}
-      <section className="pt-32 pb-20 border-b border-border/30">
+      <section className="pt-32 pb-8 border-b border-border/30">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
             <span className="section-label">Milestones</span>
@@ -51,7 +51,7 @@ const Achievements = () => {
       </section>
 
       {/* Achievement list */}
-      <section className="py-16">
+      <section className="py-8">
         <div className="section-container">
           {achievements.map((item, i) => (
             <AnimatedSection key={i} delay={i * 0.08}>
