@@ -106,18 +106,33 @@ const About = () => {
 
               <div className="space-y-4 text-sm text-muted-foreground leading-relaxed max-w-lg">
                 <p>
-                  Trained under Padma Shri Dr. A. Sivathanu Pillai, I led India's first Femto Satellite program
-                  earning five global recognitions including Guinness World Records and Asian Book of Records.
+                  Highly motivated professional with 4+ years of ISRO Scientist training under Padma Shri
+                  Dr. A. Sivathanu Pillai. Led India's first Femto Satellite program earning 5 world records
+                  including Guinness, and developed India's first hybrid rocket under the APJ Abdul Kalam SLV Mission.
                 </p>
                 <p>
-                  I developed India's first hybrid rocket under the Dr. A.P.J. Abdul Kalam SLV Mission. Skilled in
-                  AI, Machine Learning, and Full-Stack Development — combining technology and innovation for the
-                  future of space exploration.
+                  Trained at the Russian Space Research Centre. Skilled in AI/ML, Full-Stack Development, and
+                  Cyber Security. Currently pursuing B.E. in AI & ML at K.S. Rangasamy College of Technology.
                 </p>
               </div>
 
+              {/* Skills pills */}
+              <div className="flex flex-wrap gap-1.5 mt-6">
+                {skills.map((skill, i) => (
+                  <motion.span
+                    key={i}
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.4 + i * 0.03, duration: 0.3 }}
+                    className="text-[9px] font-sans tracking-[0.1em] uppercase text-accent/80 border border-accent/15 px-2 py-0.5 rounded-full bg-accent/5 hover:bg-accent/10 hover:border-accent/30 transition-colors duration-300"
+                  >
+                    {skill}
+                  </motion.span>
+                ))}
+              </div>
+
               {/* Stats row */}
-              <div className="grid grid-cols-4 gap-3 mt-8">
+              <div className="grid grid-cols-4 gap-3 mt-6">
                 {stats.map((stat, i) => (
                   <motion.div
                     key={i}
