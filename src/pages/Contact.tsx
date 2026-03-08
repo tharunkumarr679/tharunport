@@ -200,23 +200,23 @@ const Contact = () => {
       </section>
 
       {/* Quick Connect Strip */}
-      <section className="border-t border-border/20 py-16">
+      <section className="border-t border-border/20 py-8 sm:py-16">
         <div className="section-container">
           <AnimatedSection>
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-4 sm:gap-6">
               <div>
-                <h3 className="font-serif text-sm font-light text-foreground">Prefer a quick connect?</h3>
-                <p className="text-[10px] text-muted-foreground mt-1">Reach out directly via email or LinkedIn</p>
+                <h3 className="font-serif text-xs sm:text-sm font-light text-foreground">Prefer a quick connect?</h3>
+                <p className="text-[8px] sm:text-[10px] text-muted-foreground mt-1">Reach out directly via email or LinkedIn</p>
               </div>
-              <div className="flex gap-3">
-                <a href="mailto:tharunramesh543@gmail.com" className="btn-primary text-xs">
-                  Email Me <ArrowRight size={12} />
+              <div className="flex gap-2 sm:gap-3">
+                <a href="mailto:tharunramesh543@gmail.com" className="btn-primary text-[9px] sm:text-xs px-4 sm:px-8 py-2 sm:py-4">
+                  Email Me <ArrowRight size={10} />
                 </a>
                 <a
                   href="https://www.linkedin.com/in/tharunkumar-r-743b62271/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-outline text-xs"
+                  className="btn-outline text-[9px] sm:text-xs px-4 sm:px-8 py-2 sm:py-4"
                 >
                   LinkedIn
                 </a>
