@@ -126,7 +126,7 @@ const About = () => {
                 <img
                   src={tarunImg}
                   alt="TharunKumar R"
-                  className="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full aspect-[4/5] object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
                 {/* Overlay gradient */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
@@ -143,18 +143,6 @@ const About = () => {
                   </div>
                 </motion.div>
               </div>
-
-              {/* Decorative elements */}
-              <motion.div
-                className="absolute -top-3 -right-3 w-20 h-20 border border-accent/20 rounded-2xl"
-                animate={{ rotate: [0, 5, -5, 0] }}
-                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-              />
-              <motion.div
-                className="absolute -bottom-3 -left-3 w-16 h-16 border border-accent/10 rounded-full"
-                animate={{ scale: [1, 1.1, 1] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              />
             </motion.div>
           </div>
         </div>
