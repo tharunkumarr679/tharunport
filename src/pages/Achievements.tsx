@@ -91,7 +91,7 @@ const Achievements = () => (
       <div className="section-container text-center">
         <AnimatedSection>
           <span className="section-label">Featured</span>
-          <h2 className="font-serif text-5xl sm:text-7xl font-light text-foreground mb-4">
+          <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-4">
             Featured in <em className="italic">BBC News</em>
           </h2>
           <div className="divider mx-auto mb-6" />

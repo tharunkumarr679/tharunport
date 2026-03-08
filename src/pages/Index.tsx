@@ -187,7 +187,7 @@ const Index = () => {
         <div className="section-container text-center">
           <AnimatedSection>
             <span className="section-label">Contact</span>
-            <h2 className="font-serif text-5xl sm:text-7xl font-light text-foreground mb-8">
+            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-6">
               Let's <em className="italic">connect</em>
             </h2>
             <div className="divider mx-auto mb-10" />

@@ -112,7 +112,7 @@ const Certificates = () => (
           ].map((stat, i) => (
             <AnimatedSection key={i} delay={i * 0.1}>
               <div className="bg-background p-10 text-center elegant-card">
-                <p className="font-serif text-5xl font-light text-foreground mb-2">{stat.num}</p>
+                <p className="font-serif text-3xl font-light text-foreground mb-2">{stat.num}</p>
                 <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground">{stat.label}</p>
               </div>
             </AnimatedSection>

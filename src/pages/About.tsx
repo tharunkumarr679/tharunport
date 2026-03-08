@@ -128,7 +128,7 @@ const About = () => (
                   {item.year}
                 </span>
                 <div>
-                  <h3 className="font-serif text-xl sm:text-2xl font-light text-foreground mb-1">{item.title}</h3>
+                  <h3 className="font-serif text-base sm:text-lg font-light text-foreground mb-1">{item.title}</h3>
                   <p className="text-sm text-muted-foreground">{item.detail}</p>
                 </div>
               </div>
