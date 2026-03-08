@@ -76,7 +76,7 @@ const Index = () => {
                 <em className="font-serif font-light italic text-foreground/70">space & technology</em>
               </h2>
               <div className="divider mx-auto mb-8" />
-              <p className="text-base sm:text-lg font-sans text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-10">
+              <p className="text-sm font-sans text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-10">
                 Trained under Padma Shri Dr. A. Sivathanu Pillai, I've led India's first 
                 Femto Satellite program with 5 global recognitions and developed India's first 
                 hybrid rocket. Now combining aerospace expertise with AI & Machine Learning.
