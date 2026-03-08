@@ -69,11 +69,11 @@ const Index = () => {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 1.2, duration: 0.6 }}
-              className="hidden sm:grid grid-cols-2 gap-x-6 gap-y-4"
+              className="hidden sm:flex items-center gap-6"
             >
               {[
                 { value: "6+", label: "World Records" },
-                { value: "4+", label: "Years in Rocketry" },
+                { value: "4+", label: "Rocketry" },
                 { value: "14+", label: "Projects" },
                 { value: "84+", label: "Certifications" },
               ].map((stat, i) => (
@@ -84,8 +84,8 @@ const Index = () => {
                   transition={{ delay: 1.4 + i * 0.1 }}
                   className="text-center"
                 >
-                  <span className="block font-serif text-lg font-light text-foreground">{stat.value}</span>
-                  <span className="text-[7px] font-sans tracking-[0.15em] uppercase text-foreground/40">{stat.label}</span>
+                  <span className="block font-serif text-sm font-light text-foreground">{stat.value}</span>
+                  <span className="text-[6px] font-sans tracking-[0.12em] uppercase text-foreground/40">{stat.label}</span>
                 </motion.div>
               ))}
             </motion.div>
