@@ -46,6 +46,32 @@ const Index = () => {
             >
               Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
             </motion.p>
+
+            {/* Stats below name */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.2, duration: 0.6 }}
+              className="flex flex-wrap gap-6 mt-8"
+            >
+              {[
+                { value: "5+", label: "World Records" },
+                { value: "4+", label: "Years in Rocketry" },
+                { value: "14+", label: "Projects" },
+                { value: "10+", label: "Certifications" },
+              ].map((stat, i) => (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 1.4 + i * 0.1 }}
+                  className="text-center"
+                >
+                  <span className="block font-serif text-xl sm:text-2xl font-light text-foreground">{stat.value}</span>
+                  <span className="text-[8px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-foreground/40">{stat.label}</span>
+                </motion.div>
+              ))}
+            </motion.div>
           </motion.div>
 
           {/* Scroll indicator */}
@@ -59,32 +85,6 @@ const Index = () => {
               <ArrowDown size={16} className="text-foreground/30" />
             </motion.div>
           </motion.div>
-        </div>
-      </section>
-
-      {/* ===== INTRO SECTION ===== */}
-      <section className="py-28 sm:py-36">
-        <div className="section-container">
-          <div className="max-w-4xl mx-auto text-center">
-            <AnimatedSection>
-              <span className="section-label">Introduction</span>
-              <h2 className="section-title mb-8">
-                Pushing the boundaries of
-                <br />
-                <em className="font-serif font-light italic text-foreground/70">space & technology</em>
-              </h2>
-              <div className="divider mx-auto mb-8" />
-              <p className="text-sm font-sans text-muted-foreground leading-relaxed max-w-2xl mx-auto mb-10">
-                Trained under Padma Shri Dr. A. Sivathanu Pillai, I've led India's first 
-                Femto Satellite program with 5 global recognitions and developed India's first 
-                hybrid rocket. Now combining aerospace expertise with AI & Machine Learning.
-              </p>
-              <Link to="/about" className="btn-outline">
-                Read My Story
-                <ArrowRight size={14} />
-              </Link>
-            </AnimatedSection>
-          </div>
         </div>
       </section>
 
