@@ -29,22 +29,22 @@ const Index = () => {
         <div className="absolute inset-0 hero-overlay" />
 
         {/* Content at bottom */}
-        <div className="relative z-10 section-container w-full pb-20 sm:pb-24">
-          <div className="flex items-end justify-between gap-8">
+        <div className="relative z-10 section-container w-full pb-12 sm:pb-24">
+          <div className="flex items-end justify-between gap-4 sm:gap-8">
             {/* Left: Name & Quote */}
             <motion.div
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.8 }}
             >
-              <h1 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-light text-foreground leading-none tracking-tight mb-3">
+              <h1 className="font-serif text-lg sm:text-3xl lg:text-4xl font-light text-foreground leading-none tracking-tight mb-2 sm:mb-3">
                 THARUNKUMAR <span className="text-foreground/70">R</span>
               </h1>
               <motion.p
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1, duration: 0.8 }}
-                className="text-[8px] sm:text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/40 mt-2"
+                className="text-[6px] sm:text-[9px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-foreground/40 mt-1 sm:mt-2"
               >
                 Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
               </motion.p>
@@ -53,12 +53,12 @@ const Index = () => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1.1, duration: 0.8 }}
-                className="mt-6 border-l-2 border-foreground/20 pl-4 max-w-md"
+                className="mt-3 sm:mt-6 border-l border-foreground/20 pl-3 sm:pl-4 max-w-md"
               >
-                <p className="font-serif text-sm italic text-foreground/50 leading-relaxed">
+                <p className="font-serif text-[10px] sm:text-sm italic text-foreground/50 leading-relaxed">
                   "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
                 </p>
-                <cite className="block text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/30 mt-2 not-italic">
+                <cite className="block text-[7px] sm:text-[9px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-foreground/30 mt-1 sm:mt-2 not-italic">
                   — Dr. A.P.J. Abdul Kalam
                 </cite>
               </motion.blockquote>
@@ -106,16 +106,16 @@ const Index = () => {
       </section>
 
       {/* ===== ACHIEVEMENTS PREVIEW ===== */}
-      <section className="py-24 border-t border-border/30">
+      <section className="py-12 sm:py-24 border-t border-border/30">
         <div className="section-container">
-          <AnimatedSection className="mb-16">
-            <span className="section-label">Highlights</span>
-            <h2 className="section-title">
+          <AnimatedSection className="mb-8 sm:mb-16">
+            <span className="section-label text-[8px] sm:text-xs">Highlights</span>
+            <h2 className="font-serif text-lg sm:text-3xl lg:text-4xl font-light text-foreground leading-tight">
               Notable <em className="italic font-light">achievements</em>
             </h2>
           </AnimatedSection>
 
-          <div className="grid md:grid-cols-4 gap-px bg-border/30">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border/30">
             {[
               {
                 num: "06",
@@ -139,21 +139,21 @@ const Index = () => {
               },
             ].map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.12}>
-                <div className="elegant-card p-8 sm:p-10 h-full bg-background">
-                  <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/15 block mb-4">
+                <div className="elegant-card p-4 sm:p-10 h-full bg-background">
+                  <span className="font-serif text-xl sm:text-4xl font-light text-foreground/15 block mb-2 sm:mb-4">
                     {item.num}
                   </span>
-                  <h3 className="font-serif text-lg font-light text-foreground mb-2">{item.title}</h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
+                  <h3 className="font-serif text-xs sm:text-lg font-light text-foreground mb-1 sm:mb-2">{item.title}</h3>
+                  <p className="text-[9px] sm:text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
               </AnimatedSection>
             ))}
           </div>
 
-          <AnimatedSection className="mt-12 text-center" delay={0.4}>
-            <Link to="/achievements" className="btn-outline">
+          <AnimatedSection className="mt-8 sm:mt-12 text-center" delay={0.4}>
+            <Link to="/achievements" className="btn-outline text-[9px] sm:text-xs px-4 sm:px-8 py-2.5 sm:py-4">
               All Achievements
-              <ArrowRight size={14} />
+              <ArrowRight size={12} />
             </Link>
           </AnimatedSection>
         </div>

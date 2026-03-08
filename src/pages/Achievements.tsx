@@ -66,11 +66,11 @@ const Achievements = () => {
   return (
     <PageLayout>
       {/* Page header */}
-      <section className="pt-28 pb-4">
+      <section className="pt-20 sm:pt-28 pb-3 sm:pb-4">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-            <span className="section-label text-[9px]">Milestones</span>
-            <h1 className="font-serif text-xl sm:text-2xl font-light text-foreground">
+            <span className="section-label text-[7px] sm:text-[9px]">Milestones</span>
+            <h1 className="font-serif text-base sm:text-2xl font-light text-foreground">
               Achievement <em className="italic font-light">highlights</em>
             </h1>
           </motion.div>
@@ -78,9 +78,9 @@ const Achievements = () => {
       </section>
 
       {/* Achievement cards - Modern grid */}
-      <section className="py-6">
+      <section className="py-4 sm:py-6">
         <div className="section-container">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-4">
             {achievements.map((item, i) => (
               <motion.div
                 key={i}
@@ -93,35 +93,31 @@ const Achievements = () => {
                 onHoverEnd={() => setHoveredIndex(null)}
                 className="relative group cursor-pointer"
               >
-                <div className="relative overflow-hidden rounded-xl border border-border/20 bg-card p-5 h-full transition-all duration-500 group-hover:border-accent/40 group-hover:shadow-xl group-hover:shadow-accent/5">
-                  {/* Gradient overlay on hover */}
+                <div className="relative overflow-hidden rounded-xl border border-border/20 bg-card p-3 sm:p-5 h-full transition-all duration-500 group-hover:border-accent/40 group-hover:shadow-xl group-hover:shadow-accent/5">
                   <div className="absolute inset-0 bg-gradient-to-br from-accent/5 via-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
-                  {/* Icon + tag */}
-                  <div className="relative z-10 flex items-start justify-between mb-3">
+                  <div className="relative z-10 flex items-start justify-between mb-2 sm:mb-3">
                     <motion.span
-                      className="text-3xl"
+                      className="text-xl sm:text-3xl"
                       animate={hoveredIndex === i ? { scale: [1, 1.2, 1], rotate: [0, 10, -10, 0] } : {}}
                       transition={{ duration: 0.5 }}
                     >
                       {item.icon}
                     </motion.span>
-                    <span className="text-[9px] font-sans tracking-[0.2em] uppercase text-accent/70 border border-accent/15 px-2 py-0.5 rounded-full bg-accent/5">
+                    <span className="text-[7px] sm:text-[9px] font-sans tracking-[0.15em] sm:tracking-[0.2em] uppercase text-accent/70 border border-accent/15 px-1.5 sm:px-2 py-0.5 rounded-full bg-accent/5">
                       {item.tag}
                     </span>
                   </div>
 
-                  {/* Content */}
                   <div className="relative z-10">
-                    <h3 className="font-serif text-sm font-medium text-foreground mb-1.5 group-hover:text-accent transition-colors duration-300">
+                    <h3 className="font-serif text-[11px] sm:text-sm font-medium text-foreground mb-1 group-hover:text-accent transition-colors duration-300">
                       {item.title}
                     </h3>
-                    <p className="text-[11px] text-muted-foreground leading-relaxed">
+                    <p className="text-[9px] sm:text-[11px] text-muted-foreground leading-relaxed">
                       {item.description}
                     </p>
                   </div>
 
-                  {/* Bottom accent line */}
                   <motion.div
                     className="absolute bottom-0 left-0 h-[2px] bg-gradient-to-r from-accent via-primary to-accent"
                     initial={{ width: "0%" }}
@@ -136,15 +132,15 @@ const Achievements = () => {
       </section>
 
       {/* Photo Gallery */}
-      <section className="py-16 border-t border-border/30">
+      <section className="py-8 sm:py-16 border-t border-border/30">
         <div className="section-container">
           <AnimatedSection>
-            <span className="section-label">Gallery</span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-8">
+            <span className="section-label text-[7px] sm:text-xs">Gallery</span>
+            <h2 className="font-serif text-base sm:text-3xl font-light text-foreground mb-4 sm:mb-8">
               Moments & <em className="italic">Memories</em>
             </h2>
           </AnimatedSection>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">
             {gallery.map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.05}>
                 <div
@@ -159,11 +155,11 @@ const Achievements = () => {
                       loading="lazy"
                     />
                   </div>
-                  <div className="p-3">
-                    <span className="text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
+                  <div className="p-2 sm:p-3">
+                    <span className="text-[7px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
                       {item.category}
                     </span>
-                    <h3 className="font-serif text-xs sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
+                    <h3 className="font-serif text-[9px] sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
                       {item.title}
                     </h3>
                   </div>
