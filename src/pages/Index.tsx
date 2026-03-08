@@ -44,7 +44,7 @@ const Index = () => {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 1, duration: 0.8 }}
-                className="text-[10px] sm:text-xs font-sans tracking-[0.25em] uppercase text-foreground/50 mt-4"
+                className="text-[8px] sm:text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/40 mt-2"
               >
                 Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
               </motion.p>
