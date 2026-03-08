@@ -115,12 +115,17 @@ const Index = () => {
             </h2>
           </AnimatedSection>
 
-          <div className="grid md:grid-cols-3 gap-px bg-border/30">
+          <div className="grid md:grid-cols-4 gap-px bg-border/30">
             {[
               {
                 num: "06",
                 title: "World Records",
                 desc: "Guinness, World Book, Indian Book, Assist, Asian & World Union Book of Records",
+              },
+              {
+                num: "12+",
+                title: "National Awards",
+                desc: "Young Scientist Awards by TNSF & Rotary Club, science exhibition prizes & honorary awards",
               },
               {
                 num: "01",
