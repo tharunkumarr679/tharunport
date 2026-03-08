@@ -166,7 +166,7 @@ const Index = () => {
                 development, and full-stack engineering.
               </p>
               <blockquote className="border-l border-foreground/20 pl-6 mb-8">
-                <p className="font-serif text-xl italic text-foreground/70 leading-relaxed">
+                <p className="font-serif text-base italic text-foreground/70 leading-relaxed">
                   "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
                 </p>
                 <cite className="block text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mt-4 not-italic">
