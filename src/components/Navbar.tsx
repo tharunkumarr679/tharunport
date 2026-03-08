@@ -55,7 +55,8 @@ const Navbar = () => {
         </button>
 
         {/* Logo on RIGHT */}
-        <Link to="/" className="group">
+        <Link to="/" className="group flex items-center gap-2">
+          <img src={logoImg} alt="TK Logo" className="w-8 h-8 rounded-md object-cover" />
           <span className="font-serif text-sm font-light tracking-wide text-foreground transition-opacity duration-500 group-hover:opacity-70">
             THARUN<span className="font-light text-muted-foreground">KUMAR</span> <span className="text-foreground/70">R</span>
           </span>

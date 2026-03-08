@@ -23,9 +23,7 @@ const Footer = () => (
         {/* Brand */}
         <div>
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-primary-foreground font-sans text-xs font-bold tracking-wide">
-              TK
-            </div>
+            <img src={logoImg} alt="TK Logo" className="w-10 h-10 rounded-lg object-cover" />
             <span className="font-sans text-sm font-semibold tracking-[0.1em] uppercase text-foreground">
               TharunKumar R
             </span>
