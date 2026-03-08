@@ -54,7 +54,7 @@ const About = () => (
               BE.CSE (AI & ML)
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-2 leading-tight">
-              Mr. R. TharunKumar
+              Mr. R. TharunKumar R
             </h2>
             <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-10">
               Young Scientist &nbsp;·&nbsp; Rocket Science Student
