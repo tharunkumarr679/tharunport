@@ -76,18 +76,48 @@ const About = () => {
   return (
     <PageLayout>
       {/* Hero Section */}
-      <section ref={heroRef} className="pt-28 pb-16 overflow-hidden">
+      <section ref={heroRef} className="pt-20 sm:pt-28 pb-10 sm:pb-16 overflow-hidden">
         <div className="section-container">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
+          <div className="flex flex-col lg:grid lg:grid-cols-2 gap-8 sm:gap-10 items-center">
+            {/* Image - shows first on mobile */}
+            <motion.div
+              style={{ y: imageY }}
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="relative w-40 sm:w-56 mx-auto lg:max-w-sm lg:w-full lg:order-2"
+            >
+              <div className="relative overflow-hidden rounded-2xl group">
+                <img
+                  src={tarunImg}
+                  alt="TharunKumar R"
+                  className="w-full aspect-square object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+                <motion.div
+                  className="absolute bottom-2 sm:bottom-4 left-2 sm:left-4 right-2 sm:right-4 bg-card/80 backdrop-blur-md rounded-xl p-2 sm:p-3 border border-border/30"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.8, duration: 0.5 }}
+                >
+                  <div className="flex items-center gap-1.5 sm:gap-2">
+                    <Star className="w-3 h-3 sm:w-4 sm:h-4 text-accent fill-accent" />
+                    <span className="text-[9px] sm:text-xs text-foreground font-medium">Rocket Science Student & Young Scientist</span>
+                  </div>
+                </motion.div>
+              </div>
+            </motion.div>
+
             {/* Text */}
             <motion.div
               style={{ y: textY }}
               initial={{ opacity: 0, x: -50 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
+              className="lg:order-1"
             >
               <motion.span
-                className="inline-block text-[10px] font-sans tracking-[0.3em] uppercase text-accent border border-accent/20 px-3 py-1 rounded-full mb-5"
+                className="inline-block text-[8px] sm:text-[10px] font-sans tracking-[0.3em] uppercase text-accent border border-accent/20 px-2 sm:px-3 py-0.5 sm:py-1 rounded-full mb-3 sm:mb-5"
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: 0.3, duration: 0.5 }}
@@ -95,15 +125,15 @@ const About = () => {
                 About Me
               </motion.span>
 
-              <h1 className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-3 leading-[1.15]">
+              <h1 className="font-serif text-xl sm:text-3xl font-light text-foreground mb-2 sm:mb-3 leading-[1.15]">
                 Er. R. <em className="italic text-accent">TharunKumar</em>
               </h1>
 
-              <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-6">
+              <p className="text-[9px] sm:text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-4 sm:mb-6">
                 Young Scientist &nbsp;·&nbsp; BE.CSE (AI & ML)
               </p>
 
-              <div className="space-y-4 text-sm text-muted-foreground leading-relaxed max-w-lg">
+              <div className="space-y-3 sm:space-y-4 text-[11px] sm:text-sm text-muted-foreground leading-relaxed max-w-lg">
                 <p>
                   Highly motivated professional with 4+ years of ISRO Scientist training under Padma Shri
                   Dr. A. Sivathanu Pillai. Led India's first Femto Satellite program earning 5 world records
@@ -116,14 +146,14 @@ const About = () => {
               </div>
 
               {/* Skills pills */}
-              <div className="flex flex-wrap gap-1.5 mt-6">
+              <div className="flex flex-wrap gap-1 sm:gap-1.5 mt-4 sm:mt-6">
                 {skills.map((skill, i) => (
                   <motion.span
                     key={i}
                     initial={{ opacity: 0, scale: 0.8 }}
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ delay: 0.4 + i * 0.03, duration: 0.3 }}
-                    className="text-[9px] font-sans tracking-[0.1em] uppercase text-accent/80 border border-accent/15 px-2 py-0.5 rounded-full bg-accent/5 hover:bg-accent/10 hover:border-accent/30 transition-colors duration-300"
+                    className="text-[7px] sm:text-[9px] font-sans tracking-[0.1em] uppercase text-accent/80 border border-accent/15 px-1.5 sm:px-2 py-0.5 rounded-full bg-accent/5 hover:bg-accent/10 hover:border-accent/30 transition-colors duration-300"
                   >
                     {skill}
                   </motion.span>
@@ -131,7 +161,7 @@ const About = () => {
               </div>
 
               {/* Stats row */}
-              <div className="grid grid-cols-4 gap-3 mt-6">
+              <div className="grid grid-cols-4 gap-2 sm:gap-3 mt-4 sm:mt-6">
                 {stats.map((stat, i) => (
                   <motion.div
                     key={i}
@@ -140,41 +170,10 @@ const About = () => {
                     transition={{ delay: 0.5 + i * 0.1, duration: 0.4 }}
                     className="text-center"
                   >
-                    <span className="block font-serif text-xl sm:text-2xl font-light text-accent">{stat.value}</span>
-                    <span className="text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">{stat.label}</span>
+                    <span className="block font-serif text-lg sm:text-2xl font-light text-accent">{stat.value}</span>
+                    <span className="text-[7px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">{stat.label}</span>
                   </motion.div>
                 ))}
-              </div>
-            </motion.div>
-
-            {/* Image */}
-            <motion.div
-              style={{ y: imageY }}
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="relative max-w-xs mx-auto lg:max-w-sm"
-            >
-              <div className="relative overflow-hidden rounded-2xl group">
-                <img
-                  src={tarunImg}
-                  alt="TharunKumar R"
-                  className="w-full aspect-square object-cover object-top transition-transform duration-700 group-hover:scale-105"
-                />
-                {/* Overlay gradient */}
-                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
-                {/* Floating badge */}
-                <motion.div
-                  className="absolute bottom-4 left-4 right-4 bg-card/80 backdrop-blur-md rounded-xl p-3 border border-border/30"
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.8, duration: 0.5 }}
-                >
-                  <div className="flex items-center gap-2">
-                    <Star className="w-4 h-4 text-accent fill-accent" />
-                    <span className="text-xs text-foreground font-medium">Rocket Science Student & Young Scientist</span>
-                  </div>
-                </motion.div>
               </div>
             </motion.div>
           </div>
