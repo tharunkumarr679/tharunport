@@ -80,21 +80,21 @@ const Certificates = () => {
         </div>
       </section>
 
-      {/* Certificate grid */}
+      {/* Certificate Gallery */}
       <section className="py-12">
         <div className="section-container">
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="columns-2 sm:columns-3 lg:columns-4 gap-3 sm:gap-4 space-y-3 sm:space-y-4">
             {certificates.map((cert, i) => (
               <AnimatedSection key={i} delay={i * 0.05}>
                 <div
-                  className="group border border-border/20 rounded-md overflow-hidden hover:border-border/50 hover:shadow-lg transition-all duration-400 bg-card cursor-pointer"
+                  className="group break-inside-avoid border border-border/20 rounded-md overflow-hidden hover:border-border/50 hover:shadow-lg transition-all duration-400 bg-card cursor-pointer"
                   onClick={() => setSelectedImage(cert.image)}
                 >
-                  <div className="aspect-[3/4] overflow-hidden">
+                  <div className="overflow-hidden">
                     <img
                       src={cert.image}
                       alt={cert.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
                     />
                   </div>
