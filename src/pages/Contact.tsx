@@ -114,7 +114,7 @@ const Contact = () => {
             {/* Right: Contact Form */}
             <div className="md:col-span-3">
               <AnimatedSection delay={0.2}>
-                <h2 className="font-serif text-lg font-light text-foreground mb-8">
+                <h2 className="font-serif text-sm sm:text-lg font-light text-foreground mb-4 sm:mb-8">
                   Send a <em className="italic">Message</em>
                 </h2>
               </AnimatedSection>
@@ -130,56 +130,56 @@ const Contact = () => {
                     const message = (form.elements.namedItem("message") as HTMLTextAreaElement)?.value;
                     window.location.href = `mailto:tharunramesh543@gmail.com?subject=${encodeURIComponent(subject || "Contact from Portfolio")}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
                   }}
-                  className="space-y-8"
+                  className="space-y-5 sm:space-y-8"
                 >
-                  <div className="grid sm:grid-cols-2 gap-8">
+                  <div className="grid sm:grid-cols-2 gap-5 sm:gap-8">
                     <div>
-                      <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                      <label className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2 sm:mb-3">
                         Name
                       </label>
                       <input
                         name="name"
                         type="text"
                         required
-                        className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
+                        className="w-full bg-transparent border-b border-border/40 pb-2 sm:pb-3 text-[11px] sm:text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
                         placeholder="Your full name"
                       />
                     </div>
                     <div>
-                      <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                      <label className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2 sm:mb-3">
                         Email
                       </label>
                       <input
                         name="email"
                         type="email"
                         required
-                        className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
+                        className="w-full bg-transparent border-b border-border/40 pb-2 sm:pb-3 text-[11px] sm:text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
                         placeholder="your@email.com"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                    <label className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2 sm:mb-3">
                       Subject
                     </label>
                     <input
                       name="subject"
                       type="text"
-                      className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
+                      className="w-full bg-transparent border-b border-border/40 pb-2 sm:pb-3 text-[11px] sm:text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
                       placeholder="What's this about?"
                     />
                   </div>
 
                   <div>
-                    <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                    <label className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2 sm:mb-3">
                       Message
                     </label>
                     <textarea
                       name="message"
-                      rows={5}
+                      rows={4}
                       required
-                      className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors resize-none placeholder:text-muted-foreground/40"
+                      className="w-full bg-transparent border-b border-border/40 pb-2 sm:pb-3 text-[11px] sm:text-sm text-foreground focus:border-foreground/60 outline-none transition-colors resize-none placeholder:text-muted-foreground/40"
                       placeholder="Write your message here..."
                     />
                   </div>
@@ -187,10 +187,10 @@ const Contact = () => {
                   <motion.button
                     type="submit"
                     whileHover={{ x: 4 }}
-                    className="btn-primary mt-2"
+                    className="btn-primary mt-1 sm:mt-2 text-[9px] sm:text-xs px-5 sm:px-8 py-2.5 sm:py-4"
                   >
                     Send Message
-                    <ArrowRight size={14} />
+                    <ArrowRight size={12} />
                   </motion.button>
                 </form>
               </AnimatedSection>
