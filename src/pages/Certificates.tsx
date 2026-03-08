@@ -111,9 +111,9 @@ const Certificates = () => {
       </section>
 
       {/* Certificate Gallery */}
-      <section className="py-12">
+      <section className="py-8 sm:py-12">
         <div className="section-container">
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">
             {certificates.map((cert, i) => (
               <AnimatedSection key={i} delay={i * 0.05}>
                 <div
@@ -128,11 +128,11 @@ const Certificates = () => {
                       loading="lazy"
                     />
                   </div>
-                  <div className="p-3">
-                    <span className="text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
+                  <div className="p-2 sm:p-3">
+                    <span className="text-[7px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
                       {cert.category}
                     </span>
-                    <h3 className="font-serif text-xs sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
+                    <h3 className="font-serif text-[10px] sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
                       {cert.title}
                     </h3>
                   </div>
