@@ -16,6 +16,15 @@ import co2_2 from "@/assets/co2-2.jpg";
 import n1 from "@/assets/n1.jpg";
 import n2 from "@/assets/n2.jpg";
 import n3 from "@/assets/n3.jpg";
+import q1 from "@/assets/q1.jpg";
+import q2 from "@/assets/q2.jpg";
+import q3 from "@/assets/q3.jpg";
+import q4 from "@/assets/q4.jpg";
+import q5 from "@/assets/q5.jpg";
+import q6 from "@/assets/q6.jpg";
+import q7 from "@/assets/q7.jpg";
+import q8 from "@/assets/q8.jpg";
+import q9 from "@/assets/q9.jpg";
 
 const gallery = [
   { image: a1, title: "TNSF Young Scientist Award", category: "Award" },
@@ -30,6 +39,15 @@ const gallery = [
   { image: n1, title: "NASA International Space Apps Challenge — Finalist", category: "Hackathon" },
   { image: n2, title: "Naanmuthalvan Niralthiruvizha — ₹10,000 Winners", category: "Award" },
   { image: n3, title: "Earth & Space Hackathon — Award Ceremony", category: "Hackathon" },
+  { image: q1, title: "Russia Trip — The Hindu News Coverage", category: "Media" },
+  { image: q2, title: "Russia Space Centre Visit — Tamil News", category: "Media" },
+  { image: q3, title: "Russia Space Research Centre — Student Selection", category: "Media" },
+  { image: q4, title: "Institution of Engineers — Russia Trip Felicitation", category: "Event" },
+  { image: q5, title: "Russia Trip — Multi-Media News Coverage", category: "Media" },
+  { image: q6, title: "Satellite Launch — Hindu Tamil Thisai", category: "Media" },
+  { image: q7, title: "Deccan Chronicle — Satellite Launch Coverage", category: "Media" },
+  { image: q8, title: "Dinakaran — Sounding Rocket Launch", category: "Media" },
+  { image: q9, title: "APJAKSLV Mission 2023 — News Coverage", category: "Media" },
 ];
 
 const achievements = [
