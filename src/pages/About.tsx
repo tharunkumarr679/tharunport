@@ -1,6 +1,7 @@
-import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useRef, useState } from "react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 import tarunImg from "@/assets/tarun.jpg";
@@ -9,152 +10,280 @@ const expertise = [
   {
     title: "Rocket Science",
     desc: "4-year specialization under Padma Shri Dr. A. Sivathanu Pillai, renowned ISRO scientist",
+    icon: Rocket,
+    gradient: "from-orange-500/20 to-red-500/10",
   },
   {
     title: "Satellite Technology",
     desc: "Led India's first Femto Satellite program with 5 world records including Guinness",
+    icon: Satellite,
+    gradient: "from-blue-500/20 to-cyan-500/10",
   },
   {
     title: "Artificial Intelligence",
     desc: "AI/ML projects including 'Power Pulse' recognized by Naan Mudhalvan & AICTE",
+    icon: Brain,
+    gradient: "from-purple-500/20 to-pink-500/10",
   },
   {
     title: "Full-Stack Development",
     desc: "Building modern web applications with cutting-edge technologies and frameworks",
+    icon: Code,
+    gradient: "from-green-500/20 to-emerald-500/10",
   },
 ];
 
 const timeline = [
-  { year: "2021", title: "Young Scientist Award", detail: "Tamil Nadu Science Forum & Rotary Club" },
-  { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Space Zone India" },
-  { year: "2023", title: "India's First Hybrid Rocket", detail: "Dr. APJ Abdul Kalam SLV Mission" },
-  { year: "2024", title: "Power Pulse AI Project", detail: "Recognized by Naan Mudhalvan & AICTE" },
+  { year: "2021", title: "Young Scientist Award", detail: "Tamil Nadu Science Forum & Rotary Club", icon: Award },
+  { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Space Zone India", icon: Satellite },
+  { year: "2023", title: "India's First Hybrid Rocket", detail: "Dr. APJ Abdul Kalam SLV Mission", icon: Rocket },
+  { year: "2024", title: "Power Pulse AI Project", detail: "Recognized by Naan Mudhalvan & AICTE", icon: Brain },
 ];
 
-const About = () => (
-  <PageLayout>
-    {/* Page header */}
-    <section className="pt-32 pb-20 border-b border-border/30">
-      <div className="section-container">
-        <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-          <span className="section-label">About</span>
-          <h1 className="section-title">
-            The story <em className="italic font-light">behind</em>
-          </h1>
-        </motion.div>
-      </div>
-    </section>
+const stats = [
+  { value: "5+", label: "World Records" },
+  { value: "4+", label: "Years in Rocketry" },
+  { value: "10+", label: "Projects" },
+  { value: "3+", label: "AI/ML Solutions" },
+];
 
-    {/* Bio */}
-    <section className="py-24">
-      <div className="section-container">
-        <div className="grid lg:grid-cols-5 gap-16 items-start">
+const About = () => {
+  const heroRef = useRef<HTMLDivElement>(null);
+  const { scrollYProgress } = useScroll({ target: heroRef, offset: ["start start", "end start"] });
+  const imageY = useTransform(scrollYProgress, [0, 1], [0, 80]);
+  const textY = useTransform(scrollYProgress, [0, 1], [0, -30]);
+  const [activeTimeline, setActiveTimeline] = useState<number | null>(null);
+
+  return (
+    <PageLayout>
+      {/* Hero Section */}
+      <section ref={heroRef} className="pt-28 pb-16 overflow-hidden">
+        <div className="section-container">
+          <div className="grid lg:grid-cols-2 gap-10 items-center">
+            {/* Text */}
+            <motion.div
+              style={{ y: textY }}
+              initial={{ opacity: 0, x: -50 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, ease: [0.25, 0.46, 0.45, 0.94] }}
+            >
+              <motion.span
+                className="inline-block text-[10px] font-sans tracking-[0.3em] uppercase text-accent border border-accent/20 px-3 py-1 rounded-full mb-5"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 0.3, duration: 0.5 }}
+              >
+                About Me
+              </motion.span>
+
+              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-light text-foreground mb-3 leading-[1.15]">
+                Mr. R. <br />
+                <em className="italic text-accent">TharunKumar</em>
+              </h1>
+
+              <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-6">
+                Young Scientist &nbsp;·&nbsp; BE.CSE (AI & ML)
+              </p>
+
+              <div className="space-y-4 text-sm text-muted-foreground leading-relaxed max-w-lg">
+                <p>
+                  Trained under Padma Shri Dr. A. Sivathanu Pillai, I led India's first Femto Satellite program
+                  earning five global recognitions including Guinness World Records and Asian Book of Records.
+                </p>
+                <p>
+                  I developed India's first hybrid rocket under the Dr. A.P.J. Abdul Kalam SLV Mission. Skilled in
+                  AI, Machine Learning, and Full-Stack Development — combining technology and innovation for the
+                  future of space exploration.
+                </p>
+              </div>
+
+              {/* Stats row */}
+              <div className="grid grid-cols-4 gap-3 mt-8">
+                {stats.map((stat, i) => (
+                  <motion.div
+                    key={i}
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.5 + i * 0.1, duration: 0.4 }}
+                    className="text-center"
+                  >
+                    <span className="block font-serif text-xl sm:text-2xl font-light text-accent">{stat.value}</span>
+                    <span className="text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">{stat.label}</span>
+                  </motion.div>
+                ))}
+              </div>
+            </motion.div>
+
+            {/* Image */}
+            <motion.div
+              style={{ y: imageY }}
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+              className="relative"
+            >
+              <div className="relative overflow-hidden rounded-2xl group">
+                <img
+                  src={tarunImg}
+                  alt="TharunKumar R"
+                  className="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                {/* Overlay gradient */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+                {/* Floating badge */}
+                <motion.div
+                  className="absolute bottom-4 left-4 right-4 bg-card/80 backdrop-blur-md rounded-xl p-3 border border-border/30"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.8, duration: 0.5 }}
+                >
+                  <div className="flex items-center gap-2">
+                    <Star className="w-4 h-4 text-accent fill-accent" />
+                    <span className="text-xs text-foreground font-medium">Rocket Science Student & Young Scientist</span>
+                  </div>
+                </motion.div>
+              </div>
+
+              {/* Decorative elements */}
+              <motion.div
+                className="absolute -top-3 -right-3 w-20 h-20 border border-accent/20 rounded-2xl"
+                animate={{ rotate: [0, 5, -5, 0] }}
+                transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+              />
+              <motion.div
+                className="absolute -bottom-3 -left-3 w-16 h-16 border border-accent/10 rounded-full"
+                animate={{ scale: [1, 1.1, 1] }}
+                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+              />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Expertise - Interactive Cards */}
+      <section className="py-16 border-t border-border/20">
+        <div className="section-container">
+          <AnimatedSection className="mb-10">
+            <span className="text-[10px] font-sans tracking-[0.3em] uppercase text-accent mb-2 block">Expertise</span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-light text-foreground">
+              Areas of <em className="italic">excellence</em>
+            </h2>
+          </AnimatedSection>
+
+          <div className="grid sm:grid-cols-2 gap-4">
+            {expertise.map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+                whileHover={{ y: -4, scale: 1.01 }}
+                className="group cursor-pointer"
+              >
+                <div className={`relative overflow-hidden rounded-xl border border-border/20 p-6 h-full bg-card transition-all duration-500 group-hover:border-accent/30 group-hover:shadow-lg group-hover:shadow-accent/5`}>
+                  {/* Background gradient */}
+                  <div className={`absolute inset-0 bg-gradient-to-br ${item.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
+
+                  <div className="relative z-10 flex items-start gap-4">
+                    <motion.div
+                      className="p-2.5 rounded-lg bg-accent/10 border border-accent/10 group-hover:bg-accent/20 transition-colors duration-300"
+                      whileHover={{ rotate: 10 }}
+                    >
+                      <item.icon className="w-5 h-5 text-accent" />
+                    </motion.div>
+                    <div>
+                      <h3 className="font-serif text-base font-medium text-foreground mb-1 group-hover:text-accent transition-colors duration-300">
+                        {item.title}
+                      </h3>
+                      <p className="text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
+                    </div>
+                  </div>
+
+                  {/* Bottom line */}
+                  <motion.div
+                    className="absolute bottom-0 left-0 h-[2px] bg-gradient-to-r from-accent to-primary"
+                    initial={{ width: "0%" }}
+                    whileInView={{ width: "30%" }}
+                    whileHover={{ width: "100%" }}
+                    transition={{ duration: 0.4 }}
+                  />
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Timeline - Interactive */}
+      <section className="py-16 border-t border-border/20">
+        <div className="section-container">
+          <AnimatedSection className="mb-10">
+            <span className="text-[10px] font-sans tracking-[0.3em] uppercase text-accent mb-2 block">Timeline</span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-light text-foreground">
+              The <em className="italic">journey</em>
+            </h2>
+          </AnimatedSection>
+
+          <div className="relative max-w-2xl">
+            {/* Vertical line */}
+            <div className="absolute left-[18px] top-0 bottom-0 w-px bg-border/30" />
+
+            {timeline.map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, x: -30 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.12 }}
+                onHoverStart={() => setActiveTimeline(i)}
+                onHoverEnd={() => setActiveTimeline(null)}
+                className="relative pl-12 pb-8 last:pb-0 group cursor-pointer"
+              >
+                {/* Dot */}
+                <motion.div
+                  className="absolute left-2.5 top-1 w-[14px] h-[14px] rounded-full border-2 border-accent/40 bg-background group-hover:bg-accent group-hover:border-accent transition-all duration-300 z-10"
+                  animate={activeTimeline === i ? { scale: [1, 1.3, 1] } : {}}
+                  transition={{ duration: 0.4 }}
+                />
+
+                <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+                  <span className="font-serif text-lg font-light text-accent/60 group-hover:text-accent transition-colors duration-300 flex-shrink-0">
+                    {item.year}
+                  </span>
+                  <div className="bg-card/50 rounded-lg p-3 border border-border/15 group-hover:border-accent/20 group-hover:bg-card transition-all duration-300 flex-1">
+                    <div className="flex items-center gap-2 mb-0.5">
+                      <item.icon className="w-3.5 h-3.5 text-accent/50 group-hover:text-accent transition-colors" />
+                      <h3 className="font-serif text-sm font-medium text-foreground group-hover:text-accent transition-colors duration-300">
+                        {item.title}
+                      </h3>
+                    </div>
+                    <p className="text-xs text-muted-foreground pl-5.5">{item.detail}</p>
+                  </div>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
           <motion.div
+            className="mt-10"
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="lg:col-span-2"
+            transition={{ delay: 0.5 }}
           >
-            <div className="img-zoom">
-              <img src={tarunImg} alt="TharunKumar R" className="w-full aspect-[3/4] object-cover" />
-            </div>
+            <Link
+              to="/achievements"
+              className="inline-flex items-center gap-2 text-xs font-sans tracking-[0.15em] uppercase text-accent border border-accent/20 px-5 py-2.5 rounded-full hover:bg-accent/10 hover:border-accent/40 transition-all duration-300 group"
+            >
+              View Achievements
+              <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform duration-300" />
+            </Link>
           </motion.div>
-
-          <AnimatedSection delay={0.2} className="lg:col-span-3">
-            <span className="text-xs font-sans tracking-[0.25em] uppercase text-accent mb-4 block">
-              BE.CSE (AI & ML)
-            </span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-2 leading-tight">
-              Mr. R. TharunKumar
-            </h2>
-            <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-10">
-              Young Scientist &nbsp;·&nbsp; Rocket Science Student
-            </p>
-
-            <div className="space-y-6 text-muted-foreground leading-relaxed">
-              <p>
-                I have completed a 4-year specialization in rocket technology, trained under Padma Shri, Padma Bhushan
-                Dr. A. Sivathanu Pillai, a renowned ISRO scientist. I have led India's first Femto Satellite program,
-                earning five prestigious global recognitions, including Guinness World Records and Asian Book of
-                Records.
-              </p>
-              <p>
-                I developed India's first hybrid rocket under the Dr. A.P.J. Abdul Kalam SLV Mission. Alongside my
-                aerospace achievements, I have worked on multiple Artificial Intelligence projects, including the 'Power
-                Pulse' project, recently recognized by Naan Mudhalvan and AICTE.
-              </p>
-              <p>
-                Skilled in AI, Machine Learning, and Full-Stack Development, I aim to combine technology and innovation
-                to create impactful solutions for the future of space exploration and advanced computing.
-              </p>
-            </div>
-          </AnimatedSection>
         </div>
-      </div>
-    </section>
-
-    {/* Expertise */}
-    <section className="py-24 border-t border-border/30">
-      <div className="section-container">
-        <AnimatedSection className="mb-16">
-          <span className="section-label">Expertise</span>
-          <h2 className="section-title">
-            Areas of <em className="italic font-light">excellence</em>
-          </h2>
-        </AnimatedSection>
-
-        <div className="grid sm:grid-cols-2 gap-px bg-border/30">
-          {expertise.map((item, i) => (
-            <AnimatedSection key={i} delay={i * 0.1}>
-              <div className="elegant-card p-10 h-full bg-background">
-                <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/10 block mb-3">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <h3 className="font-serif text-lg font-light text-foreground mb-2">{item.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{item.desc}</p>
-              </div>
-            </AnimatedSection>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    {/* Timeline */}
-    <section className="py-24 border-t border-border/30">
-      <div className="section-container">
-        <AnimatedSection className="mb-16">
-          <span className="section-label">Timeline</span>
-          <h2 className="section-title">
-            The <em className="italic font-light">journey</em>
-          </h2>
-        </AnimatedSection>
-
-        <div className="max-w-3xl">
-          {timeline.map((item, i) => (
-            <AnimatedSection key={i} delay={i * 0.1}>
-              <div className="flex gap-8 sm:gap-12 py-8 border-b border-border/20 group">
-                <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/20 group-hover:text-foreground/50 transition-colors duration-500 flex-shrink-0 w-16">
-                  {item.year}
-                </span>
-                <div>
-                  <h3 className="font-serif text-base sm:text-lg font-light text-foreground mb-1">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground">{item.detail}</p>
-                </div>
-              </div>
-            </AnimatedSection>
-          ))}
-        </div>
-
-        <AnimatedSection className="mt-12" delay={0.5}>
-          <Link to="/achievements" className="btn-outline">
-            View Achievements
-            <ArrowRight size={14} />
-          </Link>
-        </AnimatedSection>
-      </div>
-    </section>
-  </PageLayout>
-);
+      </section>
+    </PageLayout>
+  );
+};
 
 export default About;
