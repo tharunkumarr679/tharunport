@@ -53,7 +53,7 @@ const About = () => (
             <span className="text-xs font-sans tracking-[0.25em] uppercase text-accent mb-4 block">
               BE.CSE (AI & ML)
             </span>
-            <h2 className="font-serif text-4xl sm:text-5xl font-light text-foreground mb-2 leading-tight">
+            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-2 leading-tight">
               Mr. R. TharunKumar
             </h2>
             <p className="text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mb-10">
