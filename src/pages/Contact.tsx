@@ -1,109 +1,227 @@
-import { ArrowRight, Mail, Phone, MapPin, Linkedin } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowRight, Mail, Phone, MapPin, Linkedin, Globe, Github } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
+
+const contactInfo = [
+  {
+    icon: Mail,
+    title: "Email",
+    value: "tharunramesh543@gmail.com",
+    href: "mailto:tharunramesh543@gmail.com",
+  },
+  {
+    icon: Phone,
+    title: "Phone",
+    value: "+91 7708413624",
+    href: "tel:+917708413624",
+  },
+  {
+    icon: Linkedin,
+    title: "LinkedIn",
+    value: "tharunkumar-r",
+    href: "https://www.linkedin.com/in/tharunkumar-r-743b62271/",
+    external: true,
+  },
+  {
+    icon: Globe,
+    title: "Portfolio",
+    value: "tharunkumar-port.web.app",
+    href: "https://tharunkumar-port.web.app",
+    external: true,
+  },
+  {
+    icon: MapPin,
+    title: "Location",
+    value: "Ranipet, Tamil Nadu, India",
+  },
+];
 
 const Contact = () => {
   return (
     <PageLayout>
-      <section className="pt-32 pb-24">
+      {/* Hero Banner */}
+      <section className="relative pt-28 pb-16 border-b border-border/20">
         <div className="section-container">
           <AnimatedSection>
             <span className="section-label">Get in Touch</span>
             <h1 className="section-title">
               Contact <em className="italic font-light">Me</em>
             </h1>
-            <div className="divider mb-16" />
+            <p className="text-xs text-muted-foreground max-w-md mt-4 leading-relaxed">
+              Feel free to reach out for collaborations, research opportunities, or just a friendly conversation about science and technology.
+            </p>
           </AnimatedSection>
+        </div>
+      </section>
 
-          <div className="grid md:grid-cols-2 gap-16">
-            {/* Contact Info */}
-            <AnimatedSection delay={0.1}>
-              <div className="space-y-8">
-                <div className="flex items-start gap-4">
-                  <Mail size={18} className="text-foreground/40 mt-1" />
-                  <div>
-                    <h3 className="font-serif text-sm font-light text-foreground mb-1">Email</h3>
-                    <a href="mailto:tharunramesh543@gmail.com" className="text-xs text-muted-foreground hover:text-foreground transition-colors">
-                      tharunramesh543@gmail.com
-                    </a>
+      {/* Contact Details + Form */}
+      <section className="py-20">
+        <div className="section-container">
+          <div className="grid md:grid-cols-5 gap-16">
+            {/* Left: Contact Info */}
+            <div className="md:col-span-2 space-y-10">
+              <AnimatedSection delay={0.1}>
+                <h2 className="font-serif text-lg font-light text-foreground mb-8">
+                  Contact <em className="italic">Details</em>
+                </h2>
+              </AnimatedSection>
+
+              {contactInfo.map((item, i) => (
+                <AnimatedSection key={i} delay={0.15 + i * 0.08}>
+                  <div className="flex items-start gap-4 group">
+                    <div className="w-8 h-8 flex items-center justify-center border border-border/30 group-hover:border-foreground/30 transition-colors">
+                      <item.icon size={14} className="text-foreground/40 group-hover:text-foreground/70 transition-colors" />
+                    </div>
+                    <div>
+                      <h3 className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground mb-1">
+                        {item.title}
+                      </h3>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target={item.external ? "_blank" : undefined}
+                          rel={item.external ? "noopener noreferrer" : undefined}
+                          className="text-xs text-foreground/70 hover:text-foreground transition-colors"
+                        >
+                          {item.value}
+                        </a>
+                      ) : (
+                        <p className="text-xs text-foreground/70">{item.value}</p>
+                      )}
+                    </div>
                   </div>
-                </div>
+                </AnimatedSection>
+              ))}
 
-                <div className="flex items-start gap-4">
-                  <Phone size={18} className="text-foreground/40 mt-1" />
-                  <div>
-                    <h3 className="font-serif text-sm font-light text-foreground mb-1">Phone</h3>
-                    <a href="tel:+917708413624" className="text-xs text-muted-foreground hover:text-foreground transition-colors">
-                      +91 7708413624
-                    </a>
+              {/* Availability */}
+              <AnimatedSection delay={0.6}>
+                <div className="border border-border/20 p-6 mt-6">
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="w-2 h-2 rounded-full bg-green-500/80 animate-pulse" />
+                    <span className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
+                      Available for Opportunities
+                    </span>
                   </div>
+                  <p className="text-[11px] text-muted-foreground leading-relaxed">
+                    Currently open to research collaborations, internships, and innovative projects in AI, Rocketry & Satellite Science.
+                  </p>
                 </div>
+              </AnimatedSection>
+            </div>
 
-                <div className="flex items-start gap-4">
-                  <Linkedin size={18} className="text-foreground/40 mt-1" />
-                  <div>
-                    <h3 className="font-serif text-sm font-light text-foreground mb-1">LinkedIn</h3>
-                    <a
-                      href="https://www.linkedin.com/in/tharunkumar-r-743b62271/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-xs text-muted-foreground hover:text-foreground transition-colors"
-                    >
-                      tharunkumar-r
-                    </a>
+            {/* Right: Contact Form */}
+            <div className="md:col-span-3">
+              <AnimatedSection delay={0.2}>
+                <h2 className="font-serif text-lg font-light text-foreground mb-8">
+                  Send a <em className="italic">Message</em>
+                </h2>
+              </AnimatedSection>
+
+              <AnimatedSection delay={0.3}>
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    const form = e.target as HTMLFormElement;
+                    const name = (form.elements.namedItem("name") as HTMLInputElement)?.value;
+                    const email = (form.elements.namedItem("email") as HTMLInputElement)?.value;
+                    const subject = (form.elements.namedItem("subject") as HTMLInputElement)?.value;
+                    const message = (form.elements.namedItem("message") as HTMLTextAreaElement)?.value;
+                    window.location.href = `mailto:tharunramesh543@gmail.com?subject=${encodeURIComponent(subject || "Contact from Portfolio")}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
+                  }}
+                  className="space-y-8"
+                >
+                  <div className="grid sm:grid-cols-2 gap-8">
+                    <div>
+                      <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                        Name
+                      </label>
+                      <input
+                        name="name"
+                        type="text"
+                        required
+                        className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
+                        placeholder="Your full name"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                        Email
+                      </label>
+                      <input
+                        name="email"
+                        type="email"
+                        required
+                        className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
+                        placeholder="your@email.com"
+                      />
+                    </div>
                   </div>
-                </div>
 
-                <div className="flex items-start gap-4">
-                  <MapPin size={18} className="text-foreground/40 mt-1" />
                   <div>
-                    <h3 className="font-serif text-sm font-light text-foreground mb-1">Location</h3>
-                    <p className="text-xs text-muted-foreground">Ranipet, Tamil Nadu, India</p>
+                    <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                      Subject
+                    </label>
+                    <input
+                      name="subject"
+                      type="text"
+                      className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors placeholder:text-muted-foreground/40"
+                      placeholder="What's this about?"
+                    />
                   </div>
-                </div>
-              </div>
-            </AnimatedSection>
 
-            {/* Contact Form */}
-            <AnimatedSection delay={0.2}>
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  window.location.href = "mailto:tharunramesh543@gmail.com";
-                }}
-                className="space-y-6"
-              >
-                <div>
-                  <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2">Name</label>
-                  <input
-                    type="text"
-                    className="w-full bg-transparent border-b border-border/40 pb-2 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors"
-                    placeholder="Your name"
-                  />
-                </div>
-                <div>
-                  <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2">Email</label>
-                  <input
-                    type="email"
-                    className="w-full bg-transparent border-b border-border/40 pb-2 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors"
-                    placeholder="Your email"
-                  />
-                </div>
-                <div>
-                  <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-2">Message</label>
-                  <textarea
-                    rows={4}
-                    className="w-full bg-transparent border-b border-border/40 pb-2 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors resize-none"
-                    placeholder="Your message"
-                  />
-                </div>
-                <button type="submit" className="btn-primary mt-4">
-                  Send Message
-                  <ArrowRight size={14} />
-                </button>
-              </form>
-            </AnimatedSection>
+                  <div>
+                    <label className="text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground block mb-3">
+                      Message
+                    </label>
+                    <textarea
+                      name="message"
+                      rows={5}
+                      required
+                      className="w-full bg-transparent border-b border-border/40 pb-3 text-sm text-foreground focus:border-foreground/60 outline-none transition-colors resize-none placeholder:text-muted-foreground/40"
+                      placeholder="Write your message here..."
+                    />
+                  </div>
+
+                  <motion.button
+                    type="submit"
+                    whileHover={{ x: 4 }}
+                    className="btn-primary mt-2"
+                  >
+                    Send Message
+                    <ArrowRight size={14} />
+                  </motion.button>
+                </form>
+              </AnimatedSection>
+            </div>
           </div>
+        </div>
+      </section>
+
+      {/* Quick Connect Strip */}
+      <section className="border-t border-border/20 py-16">
+        <div className="section-container">
+          <AnimatedSection>
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
+              <div>
+                <h3 className="font-serif text-sm font-light text-foreground">Prefer a quick connect?</h3>
+                <p className="text-[10px] text-muted-foreground mt-1">Reach out directly via email or LinkedIn</p>
+              </div>
+              <div className="flex gap-3">
+                <a href="mailto:tharunramesh543@gmail.com" className="btn-primary text-xs">
+                  Email Me <ArrowRight size={12} />
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/tharunkumar-r-743b62271/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline text-xs"
+                >
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
     </PageLayout>
