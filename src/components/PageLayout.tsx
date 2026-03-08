@@ -2,6 +2,7 @@ import { ReactNode } from "react";
 import { motion } from "framer-motion";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
+import AnimatedBackground from "./AnimatedBackground";
 
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
@@ -10,10 +11,11 @@ const pageVariants = {
 };
 
 const PageLayout = ({ children }: { children: ReactNode }) => (
-  <div className="min-h-screen flex flex-col">
+  <div className="min-h-screen flex flex-col relative">
+    <AnimatedBackground />
     <Navbar />
     <motion.main
-      className="flex-1"
+      className="flex-1 relative z-10"
       variants={pageVariants}
       initial="initial"
       animate="animate"
