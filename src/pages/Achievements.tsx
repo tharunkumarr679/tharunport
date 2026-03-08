@@ -66,11 +66,11 @@ const Achievements = () => {
   return (
     <PageLayout>
       {/* Page header */}
-      <section className="pt-28 pb-4">
+      <section className="pt-20 sm:pt-28 pb-3 sm:pb-4">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-            <span className="section-label text-[9px]">Milestones</span>
-            <h1 className="font-serif text-xl sm:text-2xl font-light text-foreground">
+            <span className="section-label text-[7px] sm:text-[9px]">Milestones</span>
+            <h1 className="font-serif text-base sm:text-2xl font-light text-foreground">
               Achievement <em className="italic font-light">highlights</em>
             </h1>
           </motion.div>
