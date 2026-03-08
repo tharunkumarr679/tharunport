@@ -1,5 +1,15 @@
-import { motion } from "framer-motion";
-import { useMemo } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { useMemo, useState, useEffect } from "react";
+
+interface Meteor {
+  id: number;
+  startX: number;
+  startY: number;
+  angle: number;
+  length: number;
+  duration: number;
+  delay: number;
+}
 
 const AnimatedBackground = () => {
   const stars = useMemo(
@@ -15,6 +25,28 @@ const AnimatedBackground = () => {
       })),
     []
   );
+
+  const [meteors, setMeteors] = useState<Meteor[]>([]);
+
+  useEffect(() => {
+    let id = 0;
+    const spawn = () => {
+      const meteor: Meteor = {
+        id: id++,
+        startX: Math.random() * 80 + 10,
+        startY: Math.random() * 30,
+        angle: Math.random() * 20 + 25, // 25-45 degrees
+        length: Math.random() * 120 + 80,
+        duration: Math.random() * 0.8 + 0.6,
+        delay: 0,
+      };
+      setMeteors((prev) => [...prev.slice(-4), meteor]);
+    };
+
+    spawn();
+    const interval = setInterval(spawn, Math.random() * 2000 + 1500);
+    return () => clearInterval(interval);
+  }, []);
 
   return (
     <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
@@ -42,6 +74,65 @@ const AnimatedBackground = () => {
         />
       ))}
 
+      {/* Meteors */}
+      <AnimatePresence>
+        {meteors.map((m) => {
+          const rad = (m.angle * Math.PI) / 180;
+          const dx = Math.cos(rad) * m.length;
+          const dy = Math.sin(rad) * m.length;
+
+          return (
+            <motion.div
+              key={m.id}
+              className="absolute"
+              style={{
+                left: `${m.startX}%`,
+                top: `${m.startY}%`,
+              }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: [0, 1, 1, 0] }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: m.duration, ease: "easeOut" }}
+            >
+              {/* Meteor trail */}
+              <motion.div
+                className="absolute origin-left"
+                style={{
+                  width: m.length,
+                  height: 1.5,
+                  rotate: `${m.angle}deg`,
+                  background: `linear-gradient(90deg, transparent 0%, hsl(0 0% 92% / 0.6) 40%, hsl(40 30% 55% / 0.9) 100%)`,
+                  borderRadius: 2,
+                  boxShadow: "0 0 6px 1px hsl(40 30% 55% / 0.3)",
+                }}
+                initial={{ scaleX: 0, x: 0, y: 0 }}
+                animate={{
+                  scaleX: [0, 1, 1, 0.3],
+                  x: [0, dx * 1.5],
+                  y: [0, dy * 1.5],
+                }}
+                transition={{ duration: m.duration, ease: "easeIn" }}
+              />
+              {/* Head glow */}
+              <motion.div
+                className="absolute w-2 h-2 rounded-full"
+                style={{
+                  background: "radial-gradient(circle, hsl(0 0% 100% / 0.9), hsl(40 30% 55% / 0.5), transparent)",
+                  boxShadow: "0 0 8px 3px hsl(40 30% 55% / 0.4)",
+                }}
+                initial={{ x: 0, y: 0, scale: 0 }}
+                animate={{
+                  x: [0, dx * 1.5],
+                  y: [0, dy * 1.5],
+                  scale: [0, 1.2, 1, 0],
+                }}
+                transition={{ duration: m.duration, ease: "easeIn" }}
+              />
+            </motion.div>
+          );
+        })}
+      </AnimatePresence>
+
       {/* Slow drifting glow */}
       <motion.div
         className="absolute w-[300px] h-[300px] rounded-full"
@@ -52,16 +143,6 @@ const AnimatedBackground = () => {
         }}
         animate={{ x: [0, 60, -30, 0], y: [0, -40, 30, 0] }}
         transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
-      />
-      <motion.div
-        className="absolute w-[250px] h-[250px] rounded-full"
-        style={{
-          background: "radial-gradient(circle, hsl(0 0% 92% / 0.02) 0%, transparent 70%)",
-          bottom: "15%",
-          right: "20%",
-        }}
-        animate={{ x: [0, -50, 40, 0], y: [0, 30, -50, 0] }}
-        transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
       />
     </div>
   );
