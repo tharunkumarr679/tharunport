@@ -175,22 +175,6 @@ const Achievements = () => {
         </div>
       </section>
 
-      {/* Featured callout */}
-      <section className="py-24 border-t border-border/30">
-        <div className="section-container text-center">
-          <AnimatedSection>
-            <span className="section-label">Featured</span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-4">
-              Featured in <em className="italic">BBC News</em>
-            </h2>
-            <div className="divider mx-auto mb-6" />
-            <p className="text-muted-foreground max-w-lg mx-auto leading-relaxed">
-              Our Rhumi 1 Mission and contributions to rocket science gained international media attention and coverage
-              by BBC News.
-            </p>
-          </AnimatedSection>
-        </div>
-      </section>
 
       {/* Lightbox */}
       <AnimatePresence>
