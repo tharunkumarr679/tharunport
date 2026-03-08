@@ -35,14 +35,14 @@ const Index = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            <h1 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-light text-foreground leading-none tracking-tight mb-3">
+            <h1 className="font-serif text-lg sm:text-xl lg:text-2xl font-light text-foreground leading-none tracking-tight mb-2">
               THARUNKUMAR <span className="text-foreground/70">R</span>
             </h1>
             <motion.p
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 1, duration: 0.8 }}
-              className="text-[10px] sm:text-xs font-sans tracking-[0.25em] uppercase text-foreground/50 mt-4"
+              className="text-[8px] sm:text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/50 mt-2"
             >
               Young Scientist &nbsp;·&nbsp; Rocket Science &nbsp;·&nbsp; AI Engineer
             </motion.p>
@@ -52,22 +52,22 @@ const Index = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 1.1, duration: 0.8 }}
-              className="mt-6 border-l-2 border-foreground/20 pl-4 max-w-md"
+              className="mt-4 border-l border-foreground/20 pl-3 max-w-sm"
             >
-              <p className="font-serif text-sm italic text-foreground/50 leading-relaxed">
+              <p className="font-serif text-xs italic text-foreground/50 leading-relaxed">
                 "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
               </p>
-              <cite className="block text-[9px] font-sans tracking-[0.2em] uppercase text-foreground/30 mt-2 not-italic">
+              <cite className="block text-[8px] font-sans tracking-[0.15em] uppercase text-foreground/30 mt-1 not-italic">
                 — Dr. A.P.J. Abdul Kalam
               </cite>
             </motion.blockquote>
 
             {/* Stats below name */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.2, duration: 0.6 }}
-              className="flex flex-wrap gap-6 mt-8"
+              className="flex flex-wrap gap-4 mt-4"
             >
               {[
                 { value: "5+", label: "World Records" },
@@ -77,13 +77,13 @@ const Index = () => {
               ].map((stat, i) => (
                 <motion.div
                   key={i}
-                  initial={{ opacity: 0, y: 10 }}
+                  initial={{ opacity: 0, y: 5 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 1.4 + i * 0.1 }}
                   className="text-center"
                 >
-                  <span className="block font-serif text-xl sm:text-2xl font-light text-foreground">{stat.value}</span>
-                  <span className="text-[8px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-foreground/40">{stat.label}</span>
+                  <span className="block font-serif text-base sm:text-lg font-light text-foreground">{stat.value}</span>
+                  <span className="text-[7px] sm:text-[8px] font-sans tracking-[0.12em] uppercase text-foreground/40">{stat.label}</span>
                 </motion.div>
               ))}
             </motion.div>
