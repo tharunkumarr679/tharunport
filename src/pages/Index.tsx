@@ -137,48 +137,7 @@ const Index = () => {
         </div>
       </section>
 
-      {/* ===== ABOUT PREVIEW ===== */}
-      <section className="py-24 border-t border-border/30">
-        <div className="section-container">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <AnimatedSection>
-              <div className="img-zoom">
-                <img
-                  src={tarunImg}
-                  alt="TharunKumar R"
-                  className="w-full max-w-md aspect-[3/4] object-cover"
-                />
-              </div>
-            </AnimatedSection>
 
-            <AnimatedSection delay={0.2}>
-              <span className="section-label">About</span>
-              <h2 className="section-title mb-6">
-                Science meets <em className="italic font-light">innovation</em>
-              </h2>
-              <div className="divider mb-8" />
-              <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-                I completed a 4-year specialization in rocket technology and led India's first 
-                Femto Satellite program earning five prestigious global recognitions. My work 
-                spans AI projects like 'Power Pulse' recognized by AICTE, hybrid rocket 
-                development, and full-stack engineering.
-              </p>
-              <blockquote className="border-l border-foreground/20 pl-6 mb-8">
-                <p className="font-serif text-base italic text-foreground/70 leading-relaxed">
-                  "All birds find shelter during rain, but the Eagle avoids rain by flying above the clouds."
-                </p>
-                <cite className="block text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground mt-4 not-italic">
-                  — Dr. A.P.J. Abdul Kalam
-                </cite>
-              </blockquote>
-              <Link to="/about" className="btn-primary">
-                Full Profile
-                <ArrowRight size={14} />
-              </Link>
-            </AnimatedSection>
-          </div>
-        </div>
-      </section>
 
       {/* ===== CONTACT CTA ===== */}
       <section className="py-28 border-t border-border/30">
