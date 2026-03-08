@@ -8,6 +8,7 @@ const links = [
   { to: "/about", label: "About" },
   { to: "/achievements", label: "Achievements" },
   { to: "/certificates", label: "Certificates" },
+  { to: "/contact", label: "Contact" },
 ];
 
 const Navbar = () => {

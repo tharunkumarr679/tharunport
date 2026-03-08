@@ -159,34 +159,6 @@ const Index = () => {
         </div>
       </section>
 
-
-
-      {/* ===== CONTACT CTA ===== */}
-      <section className="py-28 border-t border-border/30">
-        <div className="section-container text-center">
-          <AnimatedSection>
-            <span className="section-label">Contact</span>
-            <h2 className="font-serif text-3xl sm:text-4xl font-light text-foreground mb-6">
-              Let's <em className="italic">connect</em>
-            </h2>
-            <div className="divider mx-auto mb-10" />
-            <div className="flex flex-wrap justify-center gap-4">
-              <a href="mailto:tharunramesh543@gmail.com" className="btn-primary">
-                Send Email
-                <ArrowRight size={14} />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/tharunkumar-r-743b62271/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-outline"
-              >
-                LinkedIn
-              </a>
-            </div>
-          </AnimatedSection>
-        </div>
-      </section>
     </PageLayout>
   );
 };
