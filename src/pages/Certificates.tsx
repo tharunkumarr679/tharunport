@@ -2,7 +2,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
-import { X } from "lucide-react";
+import { X, Award, Rocket, Satellite, Brain, Shield } from "lucide-react";
 
 import c1 from "@/assets/c1.jpg";
 import c2 from "@/assets/c2.jpg";
@@ -17,67 +17,79 @@ import i1 from "@/assets/i1.jpg";
 import o1 from "@/assets/o1.jpg";
 import t1 from "@/assets/t1.jpg";
 
+const certTimeline = [
+  {
+    year: "2021",
+    icon: Award,
+    items: [
+      "Young Scientist Award — TNSF",
+      "Young Scientist Award — Rotary Club",
+      "National Level Science Exhibition — 4th Place",
+      "State Level Science Exhibition — 3rd Prize",
+      "District Level Science Exhibition — 1st Prize",
+    ],
+  },
+  {
+    year: "2022",
+    icon: Satellite,
+    items: [
+      "Guinness World Record — Femto Satellite",
+      "World Book of Records — London",
+      "Asian Book of Records",
+      "India Book of Records",
+      "Assist World Records",
+      "World Records Union",
+      "Rocket Science — Level 1 to 4 Complete",
+      "Satellite Course Complete",
+    ],
+  },
+  {
+    year: "2023",
+    icon: Rocket,
+    items: [
+      "India's First Hybrid Rocket Certificate",
+      "Honourable Students Award — Sarvam Foundation",
+      "Russian Space Research Centre Training",
+      "ISRO Scientist Project Present Program",
+    ],
+  },
+  {
+    year: "2024",
+    icon: Brain,
+    items: [
+      "NASA Space Apps Challenge — Finalist",
+      "Best Research Student Award — AEVA KSRCT",
+      "AI-ML Virtual Internship — Google for Developers (10 Weeks)",
+      "Naanmuthalvan Niralthiruvizha — ₹10,000 Winner",
+      "Power Pulse AI — Recognized by AICTE & Naan Mudhalvan",
+    ],
+  },
+  {
+    year: "2025",
+    icon: Shield,
+    items: [
+      "Oracle Certified DevOps Professional — Oracle University",
+      "Docker Foundations Professional — LinkedIn Learning",
+      "Generative AI by Microsoft — LinkedIn Learning",
+      "18-Hour Cyber Security — University of Potomac, Washington",
+      "AIML & Full-Stack Developer Intern — CubeAI Solutions, Bengaluru",
+    ],
+  },
+];
+
 const certificates = [
-  {
-    title: "World Book of Records — London",
-    category: "World Record",
-    image: c1,
-  },
-  {
-    title: "Assist World Records",
-    category: "World Record",
-    image: c2,
-  },
-  {
-    title: "Guinness World Records",
-    category: "World Record",
-    image: c3,
-  },
-  {
-    title: "India Book of Records",
-    category: "National Record",
-    image: c4,
-  },
-  {
-    title: "Asia Book of Records",
-    category: "Continental Record",
-    image: c5,
-  },
-  {
-    title: "Rotary Club — Young Scientist 2021",
-    category: "Award",
-    image: c6,
-  },
-  {
-    title: "World Records Union",
-    category: "World Record",
-    image: u1,
-  },
-  {
-    title: "AI-ML Virtual Internship — Google for Developers",
-    category: "Internship",
-    image: i1,
-  },
-  {
-    title: "Oracle Certified DevOps Professional",
-    category: "Certification",
-    image: o1,
-  },
-  {
-    title: "NCERT Exam — KS Rangasamy College",
-    category: "Achievement",
-    image: t1,
-  },
-  {
-    title: "All Certificates Collection",
-    category: "Gallery",
-    image: co1,
-  },
-  {
-    title: "Achievements & Moments",
-    category: "Gallery",
-    image: co2,
-  },
+  { title: "World Book of Records — London", category: "World Record", image: c1 },
+  { title: "Assist World Records", category: "World Record", image: c2 },
+  { title: "Guinness World Records", category: "World Record", image: c3 },
+  { title: "India Book of Records", category: "National Record", image: c4 },
+  { title: "Asia Book of Records", category: "Continental Record", image: c5 },
+  { title: "Rotary Club — Young Scientist 2021", category: "Award", image: c6 },
+  { title: "World Records Union", category: "World Record", image: u1 },
+  { title: "AI-ML Virtual Internship — Google for Developers", category: "Internship", image: i1 },
+  { title: "Oracle Certified DevOps Professional", category: "Certification", image: o1 },
+  { title: "NCERT Exam — KS Rangasamy College", category: "Achievement", image: t1 },
+  { title: "All Certificates Collection", category: "Gallery", image: co1 },
+  { title: "Achievements & Moments", category: "Gallery", image: co2 },
 ];
 
 const Certificates = () => {
