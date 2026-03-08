@@ -10,7 +10,7 @@ const Index = () => {
   return (
     <PageLayout>
       {/* ===== FULL-SCREEN HERO ===== */}
-      <section className="relative h-screen flex items-end overflow-hidden">
+      <section className="relative h-[70vh] sm:h-screen flex items-end overflow-hidden">
         {/* Background photo */}
         <motion.div
           initial={{ scale: 1.1 }}
