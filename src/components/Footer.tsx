@@ -1,6 +1,6 @@
 import { Linkedin, Instagram, Mail, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
-import logoImg from "@/assets/logo.jpg";
+import logoImg from "@/assets/logo.png";
 
 const socials = [
   { icon: Linkedin, href: "https://www.linkedin.com/in/tharunkumar-r-743b62271/", label: "LinkedIn" },
