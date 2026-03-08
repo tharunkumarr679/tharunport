@@ -120,13 +120,13 @@ const About = () => {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="relative"
+              className="relative max-w-xs mx-auto lg:max-w-sm"
             >
               <div className="relative overflow-hidden rounded-2xl group">
                 <img
                   src={tarunImg}
                   alt="TharunKumar R"
-                  className="w-full aspect-[4/5] object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  className="w-full aspect-square object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
                 {/* Overlay gradient */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
