@@ -1,5 +1,5 @@
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star } from "lucide-react";
+import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star, Shield, Globe } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useRef, useState } from "react";
 import PageLayout from "@/components/PageLayout";
@@ -9,43 +9,61 @@ import tarunImg from "@/assets/tarun.jpg";
 const expertise = [
   {
     title: "Rocket Science",
-    desc: "4-year specialization under Padma Shri Dr. A. Sivathanu Pillai, renowned ISRO scientist",
+    desc: "4-year ISRO Scientist trained under Padma Shri Dr. A. Sivathanu Pillai · 3 years Rocket Science student",
     icon: Rocket,
     gradient: "from-orange-500/20 to-red-500/10",
   },
   {
     title: "Satellite Technology",
-    desc: "Led India's first Femto Satellite program with 5 world records including Guinness",
+    desc: "Led India's first Femto Satellite program — Guinness, Asian, Indian, World Union & Assist Book of Records",
     icon: Satellite,
     gradient: "from-blue-500/20 to-cyan-500/10",
   },
   {
-    title: "Artificial Intelligence",
-    desc: "AI/ML projects including 'Power Pulse' recognized by Naan Mudhalvan & AICTE",
+    title: "AI & Machine Learning",
+    desc: "Agentic AI · Generative AI · OpenCV · Python · Power Pulse project recognized by AICTE & Naan Mudhalvan",
     icon: Brain,
     gradient: "from-purple-500/20 to-pink-500/10",
   },
   {
     title: "Full-Stack Development",
-    desc: "Building modern web applications with cutting-edge technologies and frameworks",
+    desc: "React.js · Node.js · MongoDB · Supabase · Java · 2+ years experience in Web & Mobile App development",
     icon: Code,
     gradient: "from-green-500/20 to-emerald-500/10",
   },
+  {
+    title: "Cyber Security",
+    desc: "IDS · IPS · EDR · 18-hour Cyber Security session by University of Potomac, Washington · Docker certified",
+    icon: Shield,
+    gradient: "from-red-500/20 to-orange-500/10",
+  },
+  {
+    title: "Leadership & Community",
+    desc: "TNSF Community Member · IGEN Green Engineers · Young Scientist Ranipet District Admin · Sidra Hub Team Lead",
+    icon: Globe,
+    gradient: "from-cyan-500/20 to-blue-500/10",
+  },
+];
+
+const skills = [
+  "Java", "JavaScript", "React.js", "Node.js", "Python", "HTML/CSS",
+  "Agentic AI", "Generative AI", "OpenCV", "SQL", "MongoDB", "Supabase",
+  "UI/UX", "Docker", "Cyber Security", "IDS/IPS/EDR",
 ];
 
 const timeline = [
-  { year: "2021", title: "Young Scientist Award", detail: "Tamil Nadu Science Forum & Rotary Club recognition", icon: Award },
-  { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Guinness, Asia Book, Space Zone India", icon: Satellite },
-  { year: "2023", title: "Russia Trip · TNSF Young Scientist Award", detail: "Russian Space Centre training · TNSF Young Scientist Award recognition", icon: Rocket },
-  { year: "2024", title: "Hybrid Rocket · NASA Finalist · Power Pulse AI", detail: "Dr. APJ Abdul Kalam SLV Mission · NASA Space Apps Challenge Finalist · AI project by Naan Mudhalvan & AICTE", icon: Brain },
-  { year: "2025", title: "AI/ML Engineering & Innovation", detail: "Full-Stack Development · Building next-gen space tech & AI solutions", icon: Star },
+  { year: "2021", title: "Young Scientist Award · Science Exhibitions", detail: "TNSF & Rotary Club Awards · National, State & District level science exhibition prizes", icon: Award },
+  { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Guinness, Asian, Indian, World Union & Assist Book of Records", icon: Satellite },
+  { year: "2023", title: "Russia Trip · TNSF Award · Sarvam Foundation", detail: "Russian Space Centre training · Honourable Students Award by Sarvam Foundation", icon: Rocket },
+  { year: "2024", title: "Hybrid Rocket · NASA Finalist · AI Projects", detail: "Dr. APJ Abdul Kalam SLV Mission · NASA Space Apps Challenge · Best Research Student at KSRCT", icon: Brain },
+  { year: "2025", title: "AI/ML Engineering · Full-Stack Innovation", detail: "Isaiplay · Ratehub · Civic Eye · Atmos Guard · Sidra Hub — building next-gen solutions", icon: Star },
 ];
 
 const stats = [
   { value: "5+", label: "World Records" },
   { value: "4+", label: "Years in Rocketry" },
-  { value: "10+", label: "Projects" },
-  { value: "3+", label: "AI/ML Solutions" },
+  { value: "14+", label: "Projects" },
+  { value: "10+", label: "Certifications" },
 ];
 
 const About = () => {
