@@ -76,7 +76,7 @@
   }
   .nav-link::after {
     content: '';
-    @apply absolute bottom-0 left-0 w-0 h-px bg-foreground transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)];
+    @apply absolute bottom-0 left-0 w-0 h-px bg-foreground transition-all duration-500;
   }
   .nav-link:hover::after,
   .nav-link.active::after {
