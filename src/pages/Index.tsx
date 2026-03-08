@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowDown } from "lucide-react";
 import { Link } from "react-router-dom";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
@@ -99,7 +98,7 @@ const Index = () => {
             className="absolute bottom-8 right-6 sm:right-10 lg:right-16 flex flex-col items-center gap-2"
           >
             <motion.div animate={{ y: [0, 6, 0] }} transition={{ repeat: Infinity, duration: 2 }}>
-              <ArrowDown size={16} className="text-foreground/30" />
+              <span className="text-foreground/30 text-xs">↓</span>
             </motion.div>
           </motion.div>
         </div>
@@ -153,7 +152,6 @@ const Index = () => {
           <AnimatedSection className="mt-8 sm:mt-12 text-center" delay={0.4}>
             <Link to="/achievements" className="btn-outline text-[9px] sm:text-xs px-4 sm:px-8 py-2.5 sm:py-4">
               All Achievements
-              <ArrowRight size={12} />
             </Link>
           </AnimatedSection>
         </div>

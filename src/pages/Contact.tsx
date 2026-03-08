@@ -1,37 +1,31 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Mail, Phone, MapPin, Linkedin, Globe, Github } from "lucide-react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
 
 const contactInfo = [
   {
-    icon: Mail,
     title: "Email",
     value: "tharunramesh543@gmail.com",
     href: "mailto:tharunramesh543@gmail.com",
   },
   {
-    icon: Phone,
     title: "Phone",
     value: "+91 7708413624",
     href: "tel:+917708413624",
   },
   {
-    icon: Linkedin,
     title: "LinkedIn",
     value: "tharunkumar-r",
     href: "https://www.linkedin.com/in/tharunkumar-r-743b62271/",
     external: true,
   },
   {
-    icon: Globe,
     title: "Portfolio",
     value: "tharunkumar-port.web.app",
     href: "https://tharunkumar-port.web.app",
     external: true,
   },
   {
-    icon: MapPin,
     title: "Location",
     value: "Ranipet, Tamil Nadu, India",
   },
@@ -70,10 +64,6 @@ const Contact = () => {
               {contactInfo.map((item, i) => (
                 <AnimatedSection key={i} delay={0.15 + i * 0.08}>
                   <div className="flex items-start gap-3 sm:gap-4 group">
-                    <div className="w-6 h-6 sm:w-8 sm:h-8 flex items-center justify-center border border-border/30 group-hover:border-foreground/30 transition-colors">
-                      <item.icon size={12} className="sm:hidden text-foreground/40 group-hover:text-foreground/70 transition-colors" />
-                      <item.icon size={14} className="hidden sm:block text-foreground/40 group-hover:text-foreground/70 transition-colors" />
-                    </div>
                     <div>
                       <h3 className="text-[8px] sm:text-[10px] font-sans tracking-[0.15em] uppercase text-muted-foreground mb-0.5 sm:mb-1">
                         {item.title}
@@ -190,7 +180,6 @@ const Contact = () => {
                     className="btn-primary mt-1 sm:mt-2 text-[9px] sm:text-xs px-5 sm:px-8 py-2.5 sm:py-4"
                   >
                     Send Message
-                    <ArrowRight size={12} />
                   </motion.button>
                 </form>
               </AnimatedSection>
@@ -210,7 +199,7 @@ const Contact = () => {
               </div>
               <div className="flex gap-2 sm:gap-3">
                 <a href="mailto:tharunramesh543@gmail.com" className="btn-primary text-[9px] sm:text-xs px-4 sm:px-8 py-2 sm:py-4">
-                  Email Me <ArrowRight size={10} />
+                  Email Me →
                 </a>
                 <a
                   href="https://www.linkedin.com/in/tharunkumar-r-743b62271/"

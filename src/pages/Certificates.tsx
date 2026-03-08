@@ -2,7 +2,6 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
-import { X, Award, Rocket, Satellite, Brain, Shield } from "lucide-react";
 
 import c1 from "@/assets/c1.jpg";
 import c2 from "@/assets/c2.jpg";
@@ -20,7 +19,6 @@ import t1 from "@/assets/t1.jpg";
 const certTimeline = [
   {
     year: "2021",
-    icon: Award,
     items: [
       "Young Scientist Award — TNSF",
       "Young Scientist Award — Rotary Club",
@@ -31,7 +29,6 @@ const certTimeline = [
   },
   {
     year: "2022",
-    icon: Satellite,
     items: [
       "Guinness World Record — Femto Satellite",
       "World Book of Records — London",
@@ -45,7 +42,6 @@ const certTimeline = [
   },
   {
     year: "2023",
-    icon: Rocket,
     items: [
       "India's First Hybrid Rocket Certificate",
       "Honourable Students Award — Sarvam Foundation",
@@ -55,7 +51,6 @@ const certTimeline = [
   },
   {
     year: "2024",
-    icon: Brain,
     items: [
       "NASA Space Apps Challenge — Finalist",
       "Best Research Student Award — AEVA KSRCT",
@@ -66,7 +61,6 @@ const certTimeline = [
   },
   {
     year: "2025",
-    icon: Shield,
     items: [
       "Oracle Certified DevOps Professional — Oracle University",
       "Docker Foundations Professional — LinkedIn Learning",
@@ -170,7 +164,6 @@ const Certificates = () => {
                 <div className="flex flex-col gap-1.5 sm:gap-2">
                   <div className="flex items-center gap-2 sm:gap-3">
                     <span className="font-serif text-sm sm:text-lg font-light text-accent">{group.year}</span>
-                    <group.icon className="w-3 h-3 sm:w-4 sm:h-4 text-accent/50" />
                   </div>
                   <div className="bg-card/50 rounded-xl p-3 sm:p-4 border border-border/15 space-y-1 sm:space-y-1.5">
                     {group.items.map((item, j) => (
@@ -199,12 +192,11 @@ const Certificates = () => {
       {/* Summary */}
       <section className="py-10 sm:py-16 border-t border-border/30">
         <div className="section-container">
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-px bg-border/30 max-w-2xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-px bg-border/30 max-w-2xl mx-auto">
             {[
               { num: "84+", label: "Certificates" },
               { num: "06+", label: "World Records" },
               { num: "12+", label: "National Awards" },
-              { num: "10+", label: "Internships" },
             ].map((stat, i) => (
               <AnimatedSection key={i} delay={i * 0.1}>
                 <div className="bg-background p-4 sm:p-6 text-center elegant-card">
@@ -241,10 +233,10 @@ const Certificates = () => {
               onClick={(e) => e.stopPropagation()}
             />
             <button
-              className="absolute top-4 right-4 sm:top-6 sm:right-6 p-2 rounded-full bg-secondary/50 hover:bg-secondary text-foreground/70 hover:text-foreground transition-colors"
+              className="absolute top-4 right-4 sm:top-6 sm:right-6 p-2 rounded-full bg-secondary/50 hover:bg-secondary text-foreground/70 hover:text-foreground transition-colors text-lg"
               onClick={() => setSelectedImage(null)}
             >
-              <X className="w-5 h-5" />
+              ✕
             </button>
           </motion.div>
         )}

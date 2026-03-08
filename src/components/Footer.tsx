@@ -1,13 +1,12 @@
 import { motion } from "framer-motion";
-import { Linkedin, Instagram, Mail, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import logoImg from "@/assets/logo.png";
 
 const socials = [
-  { icon: Linkedin, href: "https://www.linkedin.com/in/tharunkumar-r-743b62271/", label: "LinkedIn" },
-  { icon: Instagram, href: "https://www.instagram.com/study_boy_tharun/?igsh=OGU0MmVlOWVjOQ%3D%3D#", label: "Instagram" },
-  { icon: Mail, href: "mailto:tharunramesh543@gmail.com", label: "Email" },
-  { icon: Phone, href: "tel:+917708413624", label: "Call" },
+  { href: "https://www.linkedin.com/in/tharunkumar-r-743b62271/", label: "LinkedIn", icon: "in" },
+  { href: "https://www.instagram.com/study_boy_tharun/?igsh=OGU0MmVlOWVjOQ%3D%3D#", label: "Instagram", icon: "📷" },
+  { href: "mailto:tharunramesh543@gmail.com", label: "Email", icon: "✉" },
+  { href: "tel:+917708413624", label: "Call", icon: "📞" },
 ];
 
 const navLinks = [
@@ -64,12 +63,12 @@ const Footer = () => (
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-lg border border-border/40 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/40 hover:bg-foreground/5 transition-all duration-300"
+                className="w-10 h-10 rounded-lg border border-border/40 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/40 hover:bg-foreground/5 transition-all duration-300 text-sm"
                 title={s.label}
                 whileHover={{ y: -3, scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <s.icon size={16} strokeWidth={1.5} />
+                {s.icon}
               </motion.a>
             ))}
           </div>

@@ -1,5 +1,4 @@
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, Rocket, Satellite, Brain, Code, Award, Star, Shield, Globe, Download } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useRef, useState } from "react";
 import PageLayout from "@/components/PageLayout";
@@ -10,37 +9,31 @@ const expertise = [
   {
     title: "Rocket Science",
     desc: "4-year ISRO Scientist trained under Padma Shri Dr. A. Sivathanu Pillai · 3 years Rocket Science student",
-    icon: Rocket,
     gradient: "from-orange-500/20 to-red-500/10",
   },
   {
     title: "Satellite Technology",
     desc: "Led India's first Femto Satellite program — Guinness, Asian, Indian, World Union & Assist Book of Records",
-    icon: Satellite,
     gradient: "from-blue-500/20 to-cyan-500/10",
   },
   {
     title: "AI & Machine Learning",
     desc: "Agentic AI · Generative AI · OpenCV · Python · Power Pulse project recognized by AICTE & Naan Mudhalvan",
-    icon: Brain,
     gradient: "from-purple-500/20 to-pink-500/10",
   },
   {
     title: "Full-Stack Development",
     desc: "React.js · Node.js · MongoDB · Supabase · Java · 2+ years experience in Web & Mobile App development",
-    icon: Code,
     gradient: "from-green-500/20 to-emerald-500/10",
   },
   {
     title: "Cyber Security",
     desc: "IDS · IPS · EDR · 18-hour Cyber Security session by University of Potomac, Washington · Docker certified",
-    icon: Shield,
     gradient: "from-red-500/20 to-orange-500/10",
   },
   {
     title: "Leadership & Community",
     desc: "TNSF Community Member · IGEN Green Engineers · Young Scientist Ranipet District Admin · Sidra Hub Team Lead",
-    icon: Globe,
     gradient: "from-cyan-500/20 to-blue-500/10",
   },
 ];
@@ -52,11 +45,11 @@ const skills = [
 ];
 
 const timeline = [
-  { year: "2021", title: "Young Scientist Award · Science Exhibitions", detail: "TNSF & Rotary Club Awards · National, State & District level science exhibition prizes", icon: Award },
-  { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Guinness, Asian, Indian, World Union & Assist Book of Records", icon: Satellite },
-  { year: "2023", title: "Russia Trip · TNSF Award · Sarvam Foundation", detail: "Russian Space Centre training · Honourable Students Award by Sarvam Foundation", icon: Rocket },
-  { year: "2024", title: "Hybrid Rocket · NASA Finalist · AI Projects", detail: "Dr. APJ Abdul Kalam SLV Mission · NASA Space Apps Challenge · Best Research Student at KSRCT", icon: Brain },
-  { year: "2025", title: "AI/ML Engineering · Full-Stack Innovation", detail: "Isaiplay · Ratehub · Civic Eye · Atmos Guard · Sidra Hub — building next-gen solutions", icon: Star },
+  { year: "2021", title: "Young Scientist Award · Science Exhibitions", detail: "TNSF & Rotary Club Awards · National, State & District level science exhibition prizes" },
+  { year: "2022", title: "India's First Femto Satellite", detail: "5 World Records — Guinness, Asian, Indian, World Union & Assist Book of Records" },
+  { year: "2023", title: "Russia Trip · TNSF Award · Sarvam Foundation", detail: "Russian Space Centre training · Honourable Students Award by Sarvam Foundation" },
+  { year: "2024", title: "Hybrid Rocket · NASA Finalist · AI Projects", detail: "Dr. APJ Abdul Kalam SLV Mission · NASA Space Apps Challenge · Best Research Student at KSRCT" },
+  { year: "2025", title: "AI/ML Engineering · Full-Stack Innovation", detail: "Isaiplay · Ratehub · Civic Eye · Atmos Guard · Sidra Hub — building next-gen solutions" },
 ];
 
 const stats = [
@@ -145,7 +138,6 @@ const About = () => {
                 whileTap={{ scale: 0.98 }}
                 className="inline-flex items-center gap-2 mt-4 sm:mt-6 px-5 sm:px-6 py-2 sm:py-2.5 bg-accent text-accent-foreground text-[9px] sm:text-xs font-sans tracking-[0.15em] uppercase rounded-full hover:shadow-lg transition-all duration-300"
               >
-                <Download size={14} />
                 Download CV
               </motion.a>
 
@@ -209,13 +201,7 @@ const About = () => {
                   {/* Background gradient */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${item.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
 
-                  <div className="relative z-10 flex items-start gap-4">
-                    <motion.div
-                      className="p-2.5 rounded-lg bg-accent/10 border border-accent/10 group-hover:bg-accent/20 transition-colors duration-300"
-                      whileHover={{ rotate: 10 }}
-                    >
-                      <item.icon className="w-5 h-5 text-accent" />
-                    </motion.div>
+                  <div className="relative z-10">
                     <div>
                       <h3 className="font-serif text-base font-medium text-foreground mb-1 group-hover:text-accent transition-colors duration-300">
                         {item.title}
@@ -276,13 +262,10 @@ const About = () => {
                     {item.year}
                   </span>
                   <div className="bg-card/50 rounded-lg p-3 border border-border/15 group-hover:border-accent/20 group-hover:bg-card transition-all duration-300 flex-1">
-                    <div className="flex items-center gap-2 mb-0.5">
-                      <item.icon className="w-3.5 h-3.5 text-accent/50 group-hover:text-accent transition-colors" />
-                      <h3 className="font-serif text-sm font-medium text-foreground group-hover:text-accent transition-colors duration-300">
-                        {item.title}
-                      </h3>
-                    </div>
-                    <p className="text-xs text-muted-foreground pl-5.5">{item.detail}</p>
+                    <h3 className="font-serif text-sm font-medium text-foreground group-hover:text-accent transition-colors duration-300 mb-0.5">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs text-muted-foreground">{item.detail}</p>
                   </div>
                 </div>
               </motion.div>
@@ -301,7 +284,6 @@ const About = () => {
               className="inline-flex items-center gap-2 text-xs font-sans tracking-[0.15em] uppercase text-accent border border-accent/20 px-5 py-2.5 rounded-full hover:bg-accent/10 hover:border-accent/40 transition-all duration-300 group"
             >
               View Achievements
-              <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform duration-300" />
             </Link>
           </motion.div>
         </div>

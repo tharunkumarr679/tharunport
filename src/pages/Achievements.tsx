@@ -2,7 +2,6 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
 import PageLayout from "@/components/PageLayout";
 import AnimatedSection from "@/components/AnimatedSection";
-import { X } from "lucide-react";
 
 import a1 from "@/assets/a1.jpg";
 import a2 from "@/assets/a2.jpg";
@@ -193,10 +192,10 @@ const Achievements = () => {
               onClick={(e) => e.stopPropagation()}
             />
             <button
-              className="absolute top-4 right-4 sm:top-6 sm:right-6 p-2 rounded-full bg-secondary/50 hover:bg-secondary text-foreground/70 hover:text-foreground transition-colors"
+              className="absolute top-4 right-4 sm:top-6 sm:right-6 p-2 rounded-full bg-secondary/50 hover:bg-secondary text-foreground/70 hover:text-foreground transition-colors text-lg"
               onClick={() => setSelectedImage(null)}
             >
-              <X className="w-5 h-5" />
+              ✕
             </button>
           </motion.div>
         )}

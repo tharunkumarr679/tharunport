@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
 import logoImg from "@/assets/logo.png";
 
 const links = [
@@ -48,10 +47,10 @@ const Navbar = () => {
         {/* Mobile toggle */}
         <button
           onClick={() => setOpen(!open)}
-          className="md:hidden text-foreground/70 hover:text-foreground transition-colors"
+          className="md:hidden text-foreground/70 hover:text-foreground transition-colors text-sm"
           aria-label="Toggle menu"
         >
-          {open ? <X size={18} /> : <Menu size={18} />}
+          {open ? "✕" : "☰"}
         </button>
 
         {/* Logo on RIGHT */}
