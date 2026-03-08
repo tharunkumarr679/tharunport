@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { Linkedin, Instagram, Mail, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import logoImg from "@/assets/logo.png";
@@ -43,7 +44,7 @@ const Footer = () => (
               <Link
                 key={link.to}
                 to={link.to}
-                className="text-xs text-muted-foreground hover:text-foreground transition-colors"
+                className="text-xs text-muted-foreground hover:text-foreground hover:translate-x-1 transition-all duration-300"
               >
                 {link.label}
               </Link>
@@ -57,17 +58,19 @@ const Footer = () => (
             Connect
           </h4>
           <div className="flex gap-3">
-            {socials.map((s) => (
-              <a
+            {socials.map((s, i) => (
+              <motion.a
                 key={s.label}
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-lg border border-border/40 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/40 transition-colors"
+                className="w-10 h-10 rounded-lg border border-border/40 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-foreground/40 hover:bg-foreground/5 transition-all duration-300"
                 title={s.label}
+                whileHover={{ y: -3, scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
               >
                 <s.icon size={16} strokeWidth={1.5} />
-              </a>
+              </motion.a>
             ))}
           </div>
         </div>

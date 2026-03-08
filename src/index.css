@@ -52,6 +52,10 @@
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground font-sans antialiased;
   }
@@ -72,7 +76,7 @@
   }
   .nav-link::after {
     content: '';
-    @apply absolute bottom-0 left-0 w-0 h-px bg-foreground transition-all duration-500;
+    @apply absolute bottom-0 left-0 w-0 h-px bg-foreground transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)];
   }
   .nav-link:hover::after,
   .nav-link.active::after {
@@ -93,21 +97,35 @@
     );
   }
 
-  /* Elegant card */
+  /* Elegant card with smooth hover */
   .elegant-card {
-    @apply bg-card border border-border/50 transition-all duration-700;
+    @apply bg-card border border-border/50 transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)];
   }
   .elegant-card:hover {
-    @apply border-border bg-secondary/50;
+    @apply border-border bg-secondary/50 shadow-lg;
+    transform: translateY(-2px);
   }
 
-  /* Minimal button */
+  /* Minimal button with smooth hover */
   .btn-primary {
-    @apply inline-flex items-center gap-3 px-8 py-4 bg-foreground text-background text-xs font-sans tracking-[0.2em] uppercase transition-all duration-500 hover:bg-foreground/90;
+    @apply inline-flex items-center gap-3 px-8 py-4 bg-foreground text-background text-xs font-sans tracking-[0.2em] uppercase transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-foreground/90 hover:shadow-lg;
+  }
+  .btn-primary:hover {
+    transform: translateY(-1px);
+  }
+  .btn-primary:active {
+    transform: translateY(0);
   }
 
   .btn-outline {
-    @apply inline-flex items-center gap-3 px-8 py-4 border border-foreground/30 text-foreground text-xs font-sans tracking-[0.2em] uppercase transition-all duration-500 hover:bg-foreground/5 hover:border-foreground/60;
+    @apply inline-flex items-center gap-3 px-8 py-4 border border-foreground/30 text-foreground text-xs font-sans tracking-[0.2em] uppercase transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:bg-foreground/5 hover:border-foreground/60;
+  }
+  .btn-outline:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 25px -8px hsl(0 0% 92% / 0.1);
+  }
+  .btn-outline:active {
+    transform: translateY(0);
   }
 
   /* Section heading */
@@ -124,20 +142,38 @@
     @apply w-12 h-px bg-foreground/20;
   }
 
-  /* Image hover zoom */
+  /* Image hover zoom - smoother */
   .img-zoom {
     @apply overflow-hidden;
   }
   .img-zoom img {
-    @apply transition-transform duration-700 ease-out;
+    @apply transition-all duration-700 ease-[cubic-bezier(0.22,1,0.36,1)];
   }
   .img-zoom:hover img {
     @apply scale-105;
+    filter: brightness(1.05);
+  }
+
+  /* Smooth hover lift for any element */
+  .hover-lift {
+    @apply transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)];
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px -10px hsl(0 0% 0% / 0.3);
+  }
+
+  /* Magnetic hover effect for icons/buttons */
+  .hover-glow {
+    @apply transition-all duration-500;
+  }
+  .hover-glow:hover {
+    filter: drop-shadow(0 0 8px hsl(var(--accent) / 0.4));
   }
 
   /* Fade in animation */
   .fade-up {
-    animation: fadeUp 0.8s ease-out forwards;
+    animation: fadeUp 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     opacity: 0;
   }
 
