@@ -13,6 +13,9 @@ import c6 from "@/assets/c6.jpg";
 import co1 from "@/assets/co1.jpg";
 import co2 from "@/assets/co2.jpg";
 import u1 from "@/assets/u1.jpg";
+import i1 from "@/assets/i1.jpg";
+import o1 from "@/assets/o1.jpg";
+import t1 from "@/assets/t1.jpg";
 
 const certificates = [
   {
@@ -49,6 +52,21 @@ const certificates = [
     title: "World Records Union",
     category: "World Record",
     image: u1,
+  },
+  {
+    title: "AI-ML Virtual Internship — Google for Developers",
+    category: "Internship",
+    image: i1,
+  },
+  {
+    title: "Oracle Certified DevOps Professional",
+    category: "Certification",
+    image: o1,
+  },
+  {
+    title: "NCERT Exam — KS Rangasamy College",
+    category: "Achievement",
+    image: t1,
   },
   {
     title: "All Certificates Collection",
