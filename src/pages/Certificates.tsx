@@ -136,14 +136,16 @@ const Certificates = () => {
         <div className="section-container">
           <div className="grid grid-cols-3 gap-px bg-border/30 max-w-2xl mx-auto">
             {[
-              { num: "10+", label: "Certificates" },
-              { num: "06", label: "World Records" },
-              { num: "03", label: "National Awards" },
+              { num: "84+", label: "Certificates" },
+              { num: "06+", label: "World Records" },
+              { num: "12+", label: "National Awards" },
             ].map((stat, i) => (
               <AnimatedSection key={i} delay={i * 0.1}>
                 <div className="bg-background p-8 text-center elegant-card">
                   <p className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-1">{stat.num}</p>
-                  <p className="text-[10px] sm:text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground">{stat.label}</p>
+                  <p className="text-[10px] sm:text-xs font-sans tracking-[0.2em] uppercase text-muted-foreground">
+                    {stat.label}
+                  </p>
                 </div>
               </AnimatedSection>
             ))}
