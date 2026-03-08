@@ -37,6 +37,9 @@ const achievements = [
   { num: "02", tag: "Satellite", title: "Femto Satellite Launch", description: "Led the development and launch of femto satellites as part of the 100 Femto Satellite Payload Cubes Challenge." },
   { num: "03", tag: "Award", title: "TNSF Young Scientist Award", description: "Received the Tamil Nadu Science Forum Young Scientist Award for outstanding contributions to science and innovation." },
   { num: "04", tag: "Media", title: "BBC News Feature", description: "Featured in BBC News for the Rhumi 1 Mission and contributions to rocket science and space technology." },
+  { num: "05", tag: "International", title: "Russia Trip — Rocket Science Analysis", description: "Traveled to Russia for advanced rocket science analysis, gaining hands-on experience and international exposure in space technology." },
+  { num: "06", tag: "Hackathon", title: "NASA International Space Apps Challenge", description: "Finalized as a team for the NASA International Space Hackathon, competing among 58,000 participants from 152 countries." },
+  { num: "07", tag: "Award", title: "Naanmuthalvan Niralthiruvizha — ₹10,000 Winners", description: "Won ₹10,000 prize at the Tamil Nadu Skill Development Corporation's Naanmuthalvan Niralthiruvizha event." },
 ];
 
 const Achievements = () => {
