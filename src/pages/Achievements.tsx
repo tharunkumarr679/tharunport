@@ -62,7 +62,7 @@ const Achievements = () => (
           <AnimatedSection key={i} delay={i * 0.08}>
             <div className="flex flex-col sm:flex-row gap-6 sm:gap-12 py-12 border-b border-border/20 group">
               {/* Number */}
-              <span className="font-serif text-5xl sm:text-7xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-28">
+              <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-20">
                 {item.num}
               </span>
 
