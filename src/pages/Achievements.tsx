@@ -14,14 +14,6 @@ import s2 from "@/assets/s2.jpg";
 import s3 from "@/assets/s3.jpg";
 import co2_2 from "@/assets/co2-2.jpg";
 
-const achievements = [
-  { num: "01", tag: "Rocketry", title: "Rhumi 1 Mission", description: "Successfully designed and launched India's first hybrid rocket mission, gaining national recognition and media coverage." },
-  { num: "02", tag: "Satellite", title: "Femto Satellite Launch", description: "Developed and launched a femto satellite as part of the 100 Femto Satellite Payload Cubes Challenge." },
-  { num: "03", tag: "Award", title: "TNSF Young Scientist Award", description: "Received the prestigious Tamil Nadu Science Forum Young Scientist Award for contributions to aerospace research." },
-  { num: "04", tag: "Media", title: "Featured in BBC News", description: "Our Rhumi 1 Mission and contributions to rocket science gained international media attention and coverage by BBC News." },
-  { num: "05", tag: "Conference", title: "TNSF District Conference", description: "Presented research findings at the TNSF District Conference and received recognition for outstanding work." },
-];
-
 const gallery = [
   { image: a1, title: "TNSF Young Scientist Award", category: "Award" },
   { image: a2, title: "Awards & Trophies Collection", category: "Gallery" },
