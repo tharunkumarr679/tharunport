@@ -124,7 +124,7 @@ const About = () => (
           {timeline.map((item, i) => (
             <AnimatedSection key={i} delay={i * 0.1}>
               <div className="flex gap-8 sm:gap-12 py-8 border-b border-border/20 group">
-                <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/20 group-hover:text-foreground/50 transition-colors duration-500 flex-shrink-0 w-20">
+                <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/20 group-hover:text-foreground/50 transition-colors duration-500 flex-shrink-0 w-16">
                   {item.year}
                 </span>
                 <div>
