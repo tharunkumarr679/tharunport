@@ -66,11 +66,11 @@ const Achievements = () => {
   return (
     <PageLayout>
       {/* Page header */}
-      <section className="pt-32 pb-8 border-b border-border/30">
+      <section className="pt-28 pb-4">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-            <span className="section-label">Milestones</span>
-            <h1 className="section-title">
+            <span className="section-label text-[9px]">Milestones</span>
+            <h1 className="font-serif text-xl sm:text-2xl font-light text-foreground">
               Achievement <em className="italic font-light">highlights</em>
             </h1>
           </motion.div>
@@ -78,24 +78,24 @@ const Achievements = () => {
       </section>
 
       {/* Achievement list */}
-      <section className="py-8">
+      <section className="py-4">
         <div className="section-container">
           {achievements.map((item, i) => (
-            <AnimatedSection key={i} delay={i * 0.08}>
-              <div className="flex flex-col sm:flex-row gap-3 sm:gap-6 py-6 border-b border-border/20 group">
-                <span className="font-serif text-xl sm:text-2xl font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 sm:w-12">
+            <AnimatedSection key={i} delay={i * 0.05}>
+              <div className="flex flex-row gap-3 py-3 border-b border-border/15 group items-start">
+                <span className="font-serif text-base font-light text-foreground/8 group-hover:text-foreground/20 transition-colors duration-700 flex-shrink-0 w-8">
                   {item.num}
                 </span>
                 <div className="flex-1">
-                  <div className="flex items-center gap-3 mb-1.5 flex-wrap">
-                    <span className="text-[9px] font-sans tracking-[0.2em] uppercase text-accent border border-accent/20 px-2 py-0.5">
+                  <div className="flex items-center gap-2 mb-0.5 flex-wrap">
+                    <span className="text-[8px] font-sans tracking-[0.15em] uppercase text-accent border border-accent/20 px-1.5 py-px">
                       {item.tag}
                     </span>
                   </div>
-                  <h3 className="font-serif text-sm sm:text-base font-light text-foreground mb-1 group-hover:text-foreground/80 transition-colors duration-500">
+                  <h3 className="font-serif text-xs font-light text-foreground group-hover:text-foreground/80 transition-colors duration-500">
                     {item.title}
                   </h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed max-w-2xl">{item.description}</p>
+                  <p className="text-[10px] text-muted-foreground leading-relaxed max-w-2xl">{item.description}</p>
                 </div>
               </div>
             </AnimatedSection>
