@@ -98,7 +98,7 @@ const About = () => (
           {expertise.map((item, i) => (
             <AnimatedSection key={i} delay={i * 0.1}>
               <div className="elegant-card p-10 h-full bg-background">
-                <span className="font-serif text-4xl font-light text-foreground/10 block mb-4">
+                <span className="font-serif text-2xl sm:text-3xl font-light text-foreground/10 block mb-3">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <h3 className="font-serif text-2xl font-light text-foreground mb-3">{item.title}</h3>
