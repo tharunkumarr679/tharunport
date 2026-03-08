@@ -156,7 +156,7 @@
 
   /* Smooth hover lift for any element */
   .hover-lift {
-    @apply transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)];
+    @apply transition-all duration-500;
   }
   .hover-lift:hover {
     transform: translateY(-4px);
