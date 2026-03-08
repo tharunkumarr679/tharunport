@@ -87,7 +87,7 @@ const About = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="relative w-40 sm:w-56 mx-auto lg:max-w-sm lg:w-full lg:order-2"
             >
-              <div className="relative overflow-hidden rounded-2xl group">
+              <div className="relative overflow-hidden rounded-full lg:rounded-2xl group">
                 <img
                   src={tarunImg}
                   alt="TharunKumar R"
