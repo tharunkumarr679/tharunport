@@ -157,6 +157,7 @@ const Index = () => {
             </Link>
           </AnimatedSection>
         </div>
+      </section>
 
     </PageLayout>
   );
