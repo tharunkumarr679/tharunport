@@ -36,9 +36,7 @@ const Index = () => {
             transition={{ delay: 0.5, duration: 0.8 }}
           >
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-foreground leading-none tracking-tight mb-4">
-              THARUN
-              <br />
-              <span className="text-foreground/70">KUMAR</span>
+              THARUNKUMAR <span className="text-foreground/70">R</span>
             </h1>
             <motion.p
               initial={{ opacity: 0 }}
