@@ -55,9 +55,8 @@ const achievements = [
   { num: "02", tag: "Satellite", title: "Femto Satellite Launch", description: "Led the development and launch of femto satellites as part of the 100 Femto Satellite Payload Cubes Challenge.", icon: "🛰️" },
   { num: "03", tag: "Award", title: "TNSF Young Scientist Award", description: "Received the Tamil Nadu Science Forum Young Scientist Award for outstanding contributions to science and innovation.", icon: "🏆" },
   { num: "04", tag: "International", title: "Russia Trip — Rocket Science", description: "Traveled to Russia for advanced rocket science analysis, gaining hands-on experience and international exposure.", icon: "🌍" },
-  { num: "05", tag: "International", title: "Russia Trip — Rocket Science", description: "Traveled to Russia for advanced rocket science analysis, gaining hands-on experience and international exposure.", icon: "🌍" },
-  { num: "06", tag: "Hackathon", title: "NASA Space Apps Challenge", description: "Finalized for NASA International Space Hackathon — 58,000 participants from 152 countries.", icon: "🧑‍🚀" },
-  { num: "07", tag: "Award", title: "Naanmuthalvan — ₹10,000 Winners", description: "Won ₹10,000 prize at Tamil Nadu Skill Development Corporation's Naanmuthalvan Niralthiruvizha.", icon: "🥇" },
+  { num: "05", tag: "Hackathon", title: "NASA Space Apps Challenge", description: "Finalized for NASA International Space Hackathon — 58,000 participants from 152 countries.", icon: "🧑‍🚀" },
+  { num: "06", tag: "Award", title: "Naanmuthalvan — ₹10,000 Winners", description: "Won ₹10,000 prize at Tamil Nadu Skill Development Corporation's Naanmuthalvan Niralthiruvizha.", icon: "🥇" },
 ];
 
 const Achievements = () => {
