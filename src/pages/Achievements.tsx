@@ -73,7 +73,7 @@ const Achievements = () => (
                     {item.tag}
                   </span>
                 </div>
-                <h3 className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-3 group-hover:text-foreground/80 transition-colors duration-500">
+                <h3 className="font-serif text-lg sm:text-xl font-light text-foreground mb-2 group-hover:text-foreground/80 transition-colors duration-500">
                   {item.title}
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
