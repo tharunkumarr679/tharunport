@@ -106,16 +106,16 @@ const Index = () => {
       </section>
 
       {/* ===== ACHIEVEMENTS PREVIEW ===== */}
-      <section className="py-24 border-t border-border/30">
+      <section className="py-12 sm:py-24 border-t border-border/30">
         <div className="section-container">
-          <AnimatedSection className="mb-16">
-            <span className="section-label">Highlights</span>
-            <h2 className="section-title">
+          <AnimatedSection className="mb-8 sm:mb-16">
+            <span className="section-label text-[8px] sm:text-xs">Highlights</span>
+            <h2 className="font-serif text-lg sm:text-3xl lg:text-4xl font-light text-foreground leading-tight">
               Notable <em className="italic font-light">achievements</em>
             </h2>
           </AnimatedSection>
 
-          <div className="grid md:grid-cols-4 gap-px bg-border/30">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border/30">
             {[
               {
                 num: "06",
@@ -139,21 +139,21 @@ const Index = () => {
               },
             ].map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.12}>
-                <div className="elegant-card p-8 sm:p-10 h-full bg-background">
-                  <span className="font-serif text-3xl sm:text-4xl font-light text-foreground/15 block mb-4">
+                <div className="elegant-card p-4 sm:p-10 h-full bg-background">
+                  <span className="font-serif text-xl sm:text-4xl font-light text-foreground/15 block mb-2 sm:mb-4">
                     {item.num}
                   </span>
-                  <h3 className="font-serif text-lg font-light text-foreground mb-2">{item.title}</h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
+                  <h3 className="font-serif text-xs sm:text-lg font-light text-foreground mb-1 sm:mb-2">{item.title}</h3>
+                  <p className="text-[9px] sm:text-xs text-muted-foreground leading-relaxed">{item.desc}</p>
                 </div>
               </AnimatedSection>
             ))}
           </div>
 
-          <AnimatedSection className="mt-12 text-center" delay={0.4}>
-            <Link to="/achievements" className="btn-outline">
+          <AnimatedSection className="mt-8 sm:mt-12 text-center" delay={0.4}>
+            <Link to="/achievements" className="btn-outline text-[9px] sm:text-xs px-4 sm:px-8 py-2.5 sm:py-4">
               All Achievements
-              <ArrowRight size={14} />
+              <ArrowRight size={12} />
             </Link>
           </AnimatedSection>
         </div>

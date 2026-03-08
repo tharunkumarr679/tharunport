@@ -132,15 +132,15 @@ const Achievements = () => {
       </section>
 
       {/* Photo Gallery */}
-      <section className="py-16 border-t border-border/30">
+      <section className="py-8 sm:py-16 border-t border-border/30">
         <div className="section-container">
           <AnimatedSection>
-            <span className="section-label">Gallery</span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-light text-foreground mb-8">
+            <span className="section-label text-[7px] sm:text-xs">Gallery</span>
+            <h2 className="font-serif text-base sm:text-3xl font-light text-foreground mb-4 sm:mb-8">
               Moments & <em className="italic">Memories</em>
             </h2>
           </AnimatedSection>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">
             {gallery.map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.05}>
                 <div
@@ -155,11 +155,11 @@ const Achievements = () => {
                       loading="lazy"
                     />
                   </div>
-                  <div className="p-3">
-                    <span className="text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
+                  <div className="p-2 sm:p-3">
+                    <span className="text-[7px] sm:text-[9px] font-sans tracking-[0.15em] uppercase text-muted-foreground">
                       {item.category}
                     </span>
-                    <h3 className="font-serif text-xs sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
+                    <h3 className="font-serif text-[9px] sm:text-sm font-light text-foreground mt-0.5 leading-snug line-clamp-2">
                       {item.title}
                     </h3>
                   </div>
