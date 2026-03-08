@@ -98,14 +98,14 @@ const Certificates = () => {
   return (
     <PageLayout>
       {/* Page header */}
-      <section className="pt-32 pb-16 border-b border-border/30">
+      <section className="pt-24 sm:pt-32 pb-10 sm:pb-16 border-b border-border/30">
         <div className="section-container">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
-            <span className="section-label">Recognition</span>
-            <h1 className="section-title">
+            <span className="section-label text-[9px] sm:text-xs">Recognition</span>
+            <h1 className="font-serif text-xl sm:text-3xl lg:text-4xl font-light text-foreground leading-tight">
               Certificates & <em className="italic font-light">Awards</em>
             </h1>
-            <p className="text-sm text-muted-foreground mt-3">Click on any certificate to view full size</p>
+            <p className="text-[10px] sm:text-sm text-muted-foreground mt-2 sm:mt-3">Click on any certificate to view full size</p>
           </motion.div>
         </div>
       </section>
