@@ -116,7 +116,7 @@
   }
 
   .section-title {
-    @apply font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-foreground leading-tight;
+    @apply font-serif text-2xl sm:text-3xl lg:text-4xl font-light text-foreground leading-tight;
   }
 
   /* Divider line */

@@ -35,7 +35,7 @@ const Index = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.8 }}
           >
-            <h1 className="font-serif text-6xl sm:text-8xl lg:text-9xl font-light text-foreground leading-none tracking-tight mb-4">
+            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-light text-foreground leading-none tracking-tight mb-4">
               THARUN
               <br />
               <span className="text-foreground/70">KUMAR</span>
