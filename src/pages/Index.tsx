@@ -118,19 +118,19 @@ const Index = () => {
           <div className="grid md:grid-cols-3 gap-px bg-border/30">
             {[
               {
-                num: "05",
+                num: "06",
                 title: "World Records",
-                desc: "Guinness, World Book, Indian Book, Assist & Asian Book of Records",
+                desc: "Guinness, World Book, Indian Book, Assist, Asian & World Union Book of Records",
               },
               {
                 num: "01",
-                title: "First in India",
-                desc: "Developed India's first hybrid rocket under Dr. APJ Abdul Kalam SLV Mission",
+                title: "India's First Hybrid Rocket",
+                desc: "Built under ISRO Scientist training with 4 years of satellite & rocket science experience",
               },
               {
-                num: "04",
-                title: "Years of Training",
-                desc: "Rocket technology specialization under ISRO scientist Dr. A. Sivathanu Pillai",
+                num: "14+",
+                title: "Projects Built",
+                desc: "From AI-based SaaS apps to satellite monitoring systems, rocketry & green fuel technology",
               },
             ].map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.12}>
