@@ -26,6 +26,13 @@ const gallery = [
   { image: co2_2, title: "All Achievements & Moments", category: "Gallery" },
 ];
 
+const achievements = [
+  { num: "01", tag: "Rocketry", title: "Rhumi 1 Mission", description: "Successfully designed and launched India's first hybrid rocket, gaining national and international recognition." },
+  { num: "02", tag: "Satellite", title: "Femto Satellite Launch", description: "Led the development and launch of femto satellites as part of the 100 Femto Satellite Payload Cubes Challenge." },
+  { num: "03", tag: "Award", title: "TNSF Young Scientist Award", description: "Received the Tamil Nadu Science Forum Young Scientist Award for outstanding contributions to science and innovation." },
+  { num: "04", tag: "Media", title: "BBC News Feature", description: "Featured in BBC News for the Rhumi 1 Mission and contributions to rocket science and space technology." },
+];
+
 const Achievements = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
