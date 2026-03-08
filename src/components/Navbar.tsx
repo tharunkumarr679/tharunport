@@ -70,7 +70,7 @@ const Navbar = () => {
             transition={{ duration: 0.3 }}
             className="md:hidden bg-background/98 backdrop-blur-xl border-b border-border/20"
           >
-            <div className="section-container py-8 flex flex-col gap-1">
+            <div className="section-container py-5 flex flex-col gap-1">
               {links.map((link, i) => (
                 <motion.div
                   key={link.to}
