@@ -53,10 +53,10 @@ const timeline = [
 ];
 
 const stats = [
-  { value: "5+", label: "World Records" },
+  { value: "6+", label: "World Records" },
   { value: "4+", label: "Years in Rocketry" },
   { value: "14+", label: "Projects" },
-  { value: "10+", label: "Certifications" },
+  { value: "84+", label: "Certifications" },
 ];
 
 const About = () => {
